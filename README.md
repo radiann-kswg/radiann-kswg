@@ -7,8 +7,7 @@
 
 [公式サイト](https://www.numbertales-radiann.net/) ・
 [創作データベース](https://database.numbertales-radiann.net/) ・
-[BOOTH](https://radiann-kswg.booth.pm/) ・
-[pixivFANBOX](https://radiann-kswg.fanbox.cc/)
+[BOOTH](https://radiann-kswg.booth.pm/)
 
 </div>
 
