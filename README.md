@@ -69,7 +69,7 @@
 
 </details>
 
-ゲームジャムには 2021 年から 5 回、チームで参加しています（[孤高の剣聖](https://unityroom.com/games/kokounokensei) ・ [±5](https://github.com/radiann-kswg/Plus-Minus-5) ・ [Monkey-to-Human](https://unityroom.com/games/monkey-to-human-2d) ・ [EX-CLEAN](https://unityroom.com/games/saikyogamejam2023c) ・ [Bubble Crab](https://unityroom.com/games/bubblecrab)）。
+ゲームジャムには 2021 年から 5 回、チームで参加しています（[孤高の剣聖](https://unityroom.com/games/kokounokensei) ・ [±5（GGJ 2022）のリメイク紹介](https://www.numbertales-radiann.com/news/news202206_sxg2022.html) ・ [Monkey-to-Human（GGJ 2023・2D版）](https://unityroom.com/games/monkey-to-human-2d) ・ [EX-CLEAN](https://unityroom.com/games/saikyogamejam2023c) ・ [Bubble Crab](https://unityroom.com/games/bubblecrab)）。
 
 ### AI・Bot・画像生成
 
