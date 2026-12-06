@@ -1,6 +1,6 @@
 <div align="center">
 
-# ラジアン(柏木主税) / RadianN_kswg
+<img src="assets/banner.svg" width="100%" alt="ラジアン(柏木主税) / RadianN_kswg — 一次創作サークル「百花繚乱研究所」サークル主">
 
 一次創作サークル「百花繚乱研究所」のサークル主です。<br>
 創作を続けるうえで困ったことを、自分で道具にして解決しています。
@@ -22,6 +22,8 @@
 </p>
 
 ## 制作実績
+
+> **最近公開したもの** — [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) ・ [trit-logic](https://github.com/radiann-kswg/trit-logic) ・ [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview) ・ [100BeautiesLab_ShapeChangerAI](https://github.com/radiann-kswg/100BeautiesLab_ShapeChangerAI)
 
 ### Web・データベース
 
@@ -65,6 +67,7 @@
 | [NTsSphereChaser](https://github.com/radiann-kswg/NTsSphereChaser) | ナンバーテールズ柄の球が RouletteSphereChaser のコースを巡る観賞用アプリ（Linux 向け） |
 | [Sunrise-Sunset-Simulator](https://github.com/radiann-kswg/Sunrise-Sunset-Simulator) | 日時と観測地から太陽の高度・方位を計算し、日の出・日没を再現 |
 | [Meter-Assets-Workspace](https://github.com/radiann-kswg/Meter-Assets-Workspace) | レベルゲージや回転式メーターなど 4 種の uGUI メーター UI アセット |
+| [100BeautiesLab-CharacterVRMs](https://github.com/radiann-kswg/100BeautiesLab-CharacterVRMs) | 百花繚乱研究所の創作キャラクターの VRM モデルを管理する Unity プロジェクト |
 | [TENTOBI](https://github.com/radiann-kswg/TENTOBI) | 天動説を唱えた罰がぶっ飛んでいる件について（2020 年・C++） |
 
 </details>
@@ -75,10 +78,19 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
+| [100BeautiesLab_GeneratorsAI](https://github.com/radiann-kswg/100BeautiesLab_GeneratorsAI) | ナンバーテールズのイラストを、Gemini・OpenAI・Canva を組み合わせた 5 段階のパイプラインで生成・検査・改稿。MCP サーバとしても公開 |
+| [100BeautiesLab_ShapeChangerAI](https://github.com/radiann-kswg/100BeautiesLab_ShapeChangerAI) | 百花繚乱研究所のキャラクターの形状変化イラストを制作するワークスペース。Codex・Claude・Copilot から同じ設定で開ける |
 | [Tarot-byFateLineDealer](https://github.com/radiann-kswg/Tarot-byFateLineDealer) | 「運命線探偵78」の錦野舞によるタロット占い。Claude・Copilot・Codex・Misskey Bot の 4 つの入口が、同じ正本を実行時に読む構成 |
 | [APHRNTs_100](https://github.com/radiann-kswg/APHRNTs_100) | ナンバーテールズの「100(モモ)」と、Claude で日々の振り返りや思考整理ができるプロンプト。Misskey Bot としても動作（TypeScript・vitest） |
 | [NumberTales-MisskeyAIBot](https://github.com/radiann-kswg/NumberTales-MisskeyAIBot) | ナンバーテールズの Misskey AI Bot。GCP 上の常駐と 3 層ウォッチドッグによる自動復旧を構築（アーカイブ済み） |
 | [ImageFrequencyCheckerForHandmaidsVsAI](https://github.com/radiann-kswg/ImageFrequencyCheckerForHandmaidsVsAI) | 画素の周波数分布から、手描きのイラストか AI 生成画像かの判別を試みるツール |
+
+<details>
+<summary>ほか 1 件</summary>
+
+| リポジトリ | 内容 |
+| --- | --- |
+| [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview) | GeneratorsAI と ShapeChangerAI が共有する、生成画像の検査（識別要素・左右修正・清書の採否・個数・作風）の Python パッケージ |
 
 </details>
 
@@ -100,20 +112,23 @@
 
 </details>
 
-### ハードウェア・組み込み
+### ハードウェア・論理設計
 
 | リポジトリ | 内容 |
 | --- | --- |
 | [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
+| [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
 | [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) | 収集した 7400 シリーズ IC を型番ごとに整理し、機能やデータシートを記録する台帳 |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
 
 <details>
-<summary>ほか 3 件</summary>
+<summary>ほか 5 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
+| [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
+| [trit-logic](https://github.com/radiann-kswg/trit-logic) | `true`・`null`（未確定）・`false` を扱う、依存なしの三値論理（Strong Kleene）。JavaScript と Unity C# に対応 |
 | [7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures) | 7400 シリーズ IC の電気電子回路の構造を、ロジックファミリ別にまとめた資料 |
 | [RasPiLib_UnityGpio](https://github.com/radiann-kswg/RasPiLib_UnityGpio) | Unity 製の Linux ゲームから Raspberry Pi の GPIO を使うためのデーモンと SDK（設計段階） |
 | [RasPiOS_GadgetMonitor](https://github.com/radiann-kswg/RasPiOS_GadgetMonitor) | Raspberry Pi 4B をデスクトップ PC の稼働率モニターにする独自 OS イメージ |

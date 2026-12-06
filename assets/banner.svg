@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">ラジアン(柏木主税) / RadianN_kswg</title>
+  <desc id="d">計測コンソール風のバナー。十進の7を陰陽2本と五行5本のランプで示すパネル付き。</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#00677b" stroke-opacity=".08"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" x2="1">
+      <stop offset="0" stop-color="#00677b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00677b" stop-opacity=".12"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="1" y="1" width="1198" height="298" rx="14"/></clipPath>
+    <style>
+      text { font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, "Noto Sans JP", sans-serif; }
+      .mono { font-family: ui-monospace, "Cascadia Code", Consolas, "SFMono-Regular", Menlo, monospace; }
+      .scan { animation: sweep 9s linear infinite; }
+      @keyframes sweep { from { transform: translateX(-160px); } to { transform: translateX(1200px); } }
+      @media (prefers-reduced-motion: reduce) { .scan { animation: none; opacity: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="#f0f6f9"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect class="scan" width="160" height="300" fill="url(#scan)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="298" rx="14" fill="none" stroke="#bed2dd" stroke-width="2"/>
+
+  <!-- 左：名前と肩書き -->
+  <g transform="translate(64 0)">
+    <text class="mono" x="0" y="78" font-size="15" letter-spacing="3" fill="#00677b">RADIANN_KSWG // 100BEAUTIESLAB.</text>
+    <text x="-2" y="140" font-size="52" font-weight="700" fill="#142f46">ラジアン(柏木主税)</text>
+    <text x="0" y="182" font-size="20" fill="#406079">一次創作サークル「百花繚乱研究所」サークル主</text>
+    <line x1="0" y1="210" x2="56" y2="210" stroke="#00677b" stroke-width="3"/>
+    <text class="mono" x="0" y="244" font-size="15" fill="#506677">WEB · UNITY · AI · FONT · HARDWARE</text>
+  </g>
+
+  <!-- 右：Bi-Quinary 表示パネル（十進の 7 = 日・土） -->
+  <g transform="translate(780 52)">
+    <rect width="356" height="196" rx="10" fill="#ffffff" stroke="#bed2dd"/>
+    <text class="mono" x="20" y="32" font-size="12" letter-spacing="2" fill="#506677">BI-QUINARY  d = 5Y + X</text>
+    <text class="mono" x="336" y="32" font-size="12" text-anchor="end" fill="#00677b">CH.07</text>
+    <line x1="20" y1="46" x2="336" y2="46" stroke="#bed2dd"/>
+
+    <text class="mono" x="20" y="84" font-size="11" fill="#506677">Y</text>
+    <g font-size="13" text-anchor="middle">
+      <circle cx="62" cy="80" r="11" fill="none" stroke="#bed2dd" stroke-width="2"/>
+      <text x="62" y="110" fill="#506677">月</text>
+      <circle cx="104" cy="80" r="11" fill="#00677b"/>
+      <circle cx="104" cy="80" r="17" fill="none" stroke="#00677b" stroke-opacity=".25" stroke-width="4"/>
+      <text x="104" y="110" fill="#142f46" font-weight="700">日</text>
+    </g>
+
+    <text class="mono" x="20" y="150" font-size="11" fill="#506677">X</text>
+    <g font-size="13" text-anchor="middle">
+      <circle cx="62" cy="146" r="11" fill="none" stroke="#bed2dd" stroke-width="2"/>
+      <text x="62" y="176" fill="#506677">木</text>
+      <circle cx="104" cy="146" r="11" fill="none" stroke="#bed2dd" stroke-width="2"/>
+      <text x="104" y="176" fill="#506677">火</text>
+      <circle cx="146" cy="146" r="11" fill="#00677b"/>
+      <circle cx="146" cy="146" r="17" fill="none" stroke="#00677b" stroke-opacity=".25" stroke-width="4"/>
+      <text x="146" y="176" fill="#142f46" font-weight="700">土</text>
+      <circle cx="188" cy="146" r="11" fill="none" stroke="#bed2dd" stroke-width="2"/>
+      <text x="188" y="176" fill="#506677">金</text>
+      <circle cx="230" cy="146" r="11" fill="none" stroke="#bed2dd" stroke-width="2"/>
+      <text x="230" y="176" fill="#506677">水</text>
+    </g>
+
+    <line x1="262" y1="62" x2="262" y2="180" stroke="#bed2dd"/>
+    <text class="mono" x="300" y="146" font-size="76" font-weight="700" text-anchor="middle" fill="#142f46">7</text>
+    <text class="mono" x="300" y="176" font-size="11" text-anchor="middle" fill="#506677">DEC</text>
+  </g>
+</svg>
