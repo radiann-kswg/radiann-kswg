@@ -78,19 +78,19 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
+| [APHRNTs_100](https://github.com/radiann-kswg/APHRNTs_100) | ナンバーテールズの「100(モモ)」と、Claude で日々の振り返りや思考整理ができるプロンプト。Misskey Bot としても動作（TypeScript・vitest） |
 | [100BeautiesLab_GeneratorsAI](https://github.com/radiann-kswg/100BeautiesLab_GeneratorsAI) | ナンバーテールズのイラストを、Gemini・OpenAI・Canva を組み合わせた 5 段階のパイプラインで生成・検査・改稿。MCP サーバとしても公開 |
 | [100BeautiesLab_ShapeChangerAI](https://github.com/radiann-kswg/100BeautiesLab_ShapeChangerAI) | 百花繚乱研究所のキャラクターの形状変化イラストを制作するワークスペース。Codex・Claude・Copilot から同じ設定で開ける |
 | [Tarot-byFateLineDealer](https://github.com/radiann-kswg/Tarot-byFateLineDealer) | 「運命線探偵78」の錦野舞によるタロット占い。Claude・Copilot・Codex・Misskey Bot の 4 つの入口が、同じ正本を実行時に読む構成 |
-| [APHRNTs_100](https://github.com/radiann-kswg/APHRNTs_100) | ナンバーテールズの「100(モモ)」と、Claude で日々の振り返りや思考整理ができるプロンプト。Misskey Bot としても動作（TypeScript・vitest） |
-| [NumberTales-MisskeyAIBot](https://github.com/radiann-kswg/NumberTales-MisskeyAIBot) | ナンバーテールズの Misskey AI Bot。GCP 上の常駐と 3 層ウォッチドッグによる自動復旧を構築（アーカイブ済み） |
 | [ImageFrequencyCheckerForHandmaidsVsAI](https://github.com/radiann-kswg/ImageFrequencyCheckerForHandmaidsVsAI) | 画素の周波数分布から、手描きのイラストか AI 生成画像かの判別を試みるツール |
 
 <details>
-<summary>ほか 1 件</summary>
+<summary>ほか 2 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
 | [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview) | GeneratorsAI と ShapeChangerAI が共有する、生成画像の検査（識別要素・左右修正・清書の採否・個数・作風）の Python パッケージ |
+| [NumberTales-MisskeyAIBot](https://github.com/radiann-kswg/NumberTales-MisskeyAIBot) | ナンバーテールズの Misskey AI Bot。GCP 上の常駐と 3 層ウォッチドッグによる自動復旧を構築（アーカイブ済み） |
 
 </details>
 
@@ -127,11 +127,11 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
-| [trit-logic](https://github.com/radiann-kswg/trit-logic) | `true`・`null`（未確定）・`false` を扱う、依存なしの三値論理（Strong Kleene）。JavaScript と Unity C# に対応 |
 | [7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures) | 7400 シリーズ IC の電気電子回路の構造を、ロジックファミリ別にまとめた資料 |
+| [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
 | [RasPiLib_UnityGpio](https://github.com/radiann-kswg/RasPiLib_UnityGpio) | Unity 製の Linux ゲームから Raspberry Pi の GPIO を使うためのデーモンと SDK（設計段階） |
 | [RasPiOS_GadgetMonitor](https://github.com/radiann-kswg/RasPiOS_GadgetMonitor) | Raspberry Pi 4B をデスクトップ PC の稼働率モニターにする独自 OS イメージ |
+| [trit-logic](https://github.com/radiann-kswg/trit-logic) | `true`・`null`（未確定）・`false` を扱う、依存なしの三値論理（Strong Kleene）。JavaScript と Unity C# に対応 |
 
 </details>
 
