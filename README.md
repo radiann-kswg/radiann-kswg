@@ -27,6 +27,8 @@
 
 ### Web・データベース
 
+<img src="assets/headers/web-database.webp" width="100%" alt="公式サイト3つの画面（ナンバーテールズ・運命線探偵78・獣爾騎兵）">
+
 | リポジトリ | 内容 |
 | --- | --- |
 | [100BeautiesLab_CreationsDB](https://github.com/radiann-kswg/100BeautiesLab_CreationsDB) | 創作キャラクターの設定を公開するデータベース。Service Worker が JSON から応答を組み立てる擬似 REST API を実装（[公開サイト](https://database.numbertales-radiann.net/)） |
@@ -46,6 +48,8 @@
 </details>
 
 ### Unity・3DCG
+
+<img src="assets/headers/unity-3dcg.webp" width="100%" alt="観賞用ボール抽選機のコース、クォータニオン儀、形状変化シェーダーの比較">
 
 | リポジトリ | 内容 |
 | --- | --- |
@@ -76,6 +80,8 @@
 
 ### AI・Bot・画像生成
 
+<img src="assets/headers/ai-bot.webp" width="100%" alt="5段階の画像生成パイプラインの構成と、Misskey Bot「100(モモ)」のプロフィール画面">
+
 | リポジトリ | 内容 |
 | --- | --- |
 | [APHRNTs_100](https://github.com/radiann-kswg/APHRNTs_100) | ナンバーテールズの「100(モモ)」と、Claude で日々の振り返りや思考整理ができるプロンプト。Misskey Bot としても動作（TypeScript・vitest） |
@@ -96,6 +102,8 @@
 
 ### フォント・画像処理
 
+<img src="assets/headers/font-image.webp" width="100%" alt="PenchantManufacture で組んだ数式、同フォントの見本、Secvier の図柄絵文字">
+
 | リポジトリ | 内容 |
 | --- | --- |
 | [PenchantManufacture_ImageAssets](https://github.com/radiann-kswg/PenchantManufacture_ImageAssets) | 自作の英数字フォント「PenchantManufacture」と、SNS 向けの図柄絵文字アセット集（[BOOTH](https://radiann-kswg.booth.pm/items/3960545)） |
@@ -113,6 +121,8 @@
 </details>
 
 ### ハードウェア・論理設計
+
+<img src="assets/headers/hardware-logic.webp" width="100%" alt="収集した7400シリーズIC、Bi-Quinary の2+5線表示、Ulanzi TC002 の表示見本">
 
 | リポジトリ | 内容 |
 | --- | --- |
