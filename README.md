@@ -23,7 +23,7 @@
 
 ## 制作実績
 
-> **最近公開したもの** — [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)/[quadit-logic](https://github.com/radiann-kswg/quadit-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) ・ [trit-logic](https://github.com/radiann-kswg/trit-logic) ・ [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview)
+> **最近公開したもの** — [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) ・ [trit-logic](https://github.com/radiann-kswg/trit-logic) ・ [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview)
 
 ### Web・データベース
 
