@@ -23,7 +23,7 @@
 
 ## 制作実績
 
-> **最近公開したもの** — [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) ・ [trit-logic](https://github.com/radiann-kswg/trit-logic) ・ [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview) ・ [100BeautiesLab_ShapeChangerAI](https://github.com/radiann-kswg/100BeautiesLab_ShapeChangerAI)
+> **最近公開したもの** — [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) ・ [trit-logic](https://github.com/radiann-kswg/trit-logic) ・ [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview)
 
 ### Web・データベース
 
@@ -126,9 +126,10 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
+| [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) | 収集した 7400 シリーズ IC を型番ごとに整理し、機能やデータシートを記録する台帳 |
+| [quint-logic](https://github.com/radiann-kswg/quint-logic) | 五行陰陽論に着想を得た「水金土火木」の5状態を扱う、依存なしの五値論理。JavaScript と Unity C# に対応 |
 | [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
 | [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
-| [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) | 収集した 7400 シリーズ IC を型番ごとに整理し、機能やデータシートを記録する台帳 |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
 
@@ -137,11 +138,11 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
+| [trit-logic](https://github.com/radiann-kswg/trit-logic) | `true`・`null`（未確定）・`false` を扱う、依存なしの三値論理（Strong Kleene）。JavaScript と Unity C# に対応 |
 | [7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures) | 7400 シリーズ IC の電気電子回路の構造を、ロジックファミリ別にまとめた資料 |
 | [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
 | [RasPiLib_UnityGpio](https://github.com/radiann-kswg/RasPiLib_UnityGpio) | Unity 製の Linux ゲームから Raspberry Pi の GPIO を使うためのデーモンと SDK（設計段階） |
 | [RasPiOS_GadgetMonitor](https://github.com/radiann-kswg/RasPiOS_GadgetMonitor) | Raspberry Pi 4B をデスクトップ PC の稼働率モニターにする独自 OS イメージ |
-| [trit-logic](https://github.com/radiann-kswg/trit-logic) | `true`・`null`（未確定）・`false` を扱う、依存なしの三値論理（Strong Kleene）。JavaScript と Unity C# に対応 |
 
 </details>
 
