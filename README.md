@@ -55,24 +55,24 @@
 | --- | --- |
 | [Plus-Minus-NumberTales](https://github.com/radiann-kswg/Plus-Minus-NumberTales) | Global Game Jam 2022 の出場作品を、ナンバーテールズの公式パズルアクションとして作り直したゲーム（[unityroom](https://unityroom.com/games/plus-minus-numbertales)） |
 | [QuaternionViewer](https://github.com/radiann-kswg/QuaternionViewer) | 3D の回転を表すクォータニオンを、モデルを回しながら学べる「クォータニオン儀」（[unityroom](https://unityroom.com/games/quaternion-globe)） |
-| [AstroScope](https://github.com/radiann-kswg/AstroScope) | 西洋占星術と東洋占星術（九星気学・旧暦）の占術盤を切り替えて、日時を前後させながら確かめられるツール（[unityroom](https://unityroom.com/games/astroscope-the-astrology-engine)） |
 | [ActorExplorerTRPG](https://github.com/radiann-kswg/ActorExplorerTRPG) | AI をゲームマスターにして一人で遊べる TRPG フレームワーク。ルールブックとシナリオは JSON で差し替え可能 |
-| [RouletteSphereChaser](https://github.com/radiann-kswg/RouletteSphereChaser) | Blender と Unity 6 を MCP で AI に操作させて作った、観賞用のボール抽選機 |
+| [AstroScope](https://github.com/radiann-kswg/AstroScope) | 西洋占星術と東洋占星術（九星気学・旧暦）の占術盤を切り替えて、日時を前後させながら確かめられるツール（[unityroom](https://unityroom.com/games/astroscope-the-astrology-engine)） |
 | [VRCShader_ShapeChange](https://github.com/radiann-kswg/VRCShader_ShapeChange) | アバターを立方体・球・円柱など 16 種類の形に変える VRChat 向けシェーダー（VCC / ALCOM 対応） |
+| [RouletteSphereChaser](https://github.com/radiann-kswg/RouletteSphereChaser) | Blender と Unity 6 を MCP で AI に操作させて作った、観賞用のボール抽選機 |
 
 <details>
 <summary>ほか 8 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
+| [100BeautiesLab-CharacterVRMs](https://github.com/radiann-kswg/100BeautiesLab-CharacterVRMs) | 百花繚乱研究所の創作キャラクターの VRM モデルを管理する Unity プロジェクト |
 | [NTsWallpaperEngine](https://github.com/radiann-kswg/NTsWallpaperEngine) | ナンバーテールズのライブ壁紙・サイネージ |
 | [LotteryBallKit](https://github.com/radiann-kswg/LotteryBallKit) | 抽選機用のボールを好きなテクスチャに変えて使える素材集 |
 | [NTsLotteryEngine](https://github.com/radiann-kswg/NTsLotteryEngine) | ナンバーテールズのコアフォルダ姿をボール抽選機の球に見立てた派生作品 |
 | [NTsSphereChaser](https://github.com/radiann-kswg/NTsSphereChaser) | ナンバーテールズ柄の球が RouletteSphereChaser のコースを巡る観賞用アプリ（Linux 向け） |
 | [Sunrise-Sunset-Simulator](https://github.com/radiann-kswg/Sunrise-Sunset-Simulator) | 日時と観測地から太陽の高度・方位を計算し、日の出・日没を再現 |
 | [Meter-Assets-Workspace](https://github.com/radiann-kswg/Meter-Assets-Workspace) | レベルゲージや回転式メーターなど 4 種の uGUI メーター UI アセット |
-| [100BeautiesLab-CharacterVRMs](https://github.com/radiann-kswg/100BeautiesLab-CharacterVRMs) | 百花繚乱研究所の創作キャラクターの VRM モデルを管理する Unity プロジェクト |
-| [TENTOBI](https://github.com/radiann-kswg/TENTOBI) | 天動説を唱えた罰がぶっ飛んでいる件について（2020 年・C++） |
+| [TENTOBI](https://github.com/radiann-kswg/TENTOBI) | 天動説を唱えた罰がぶっ飛んでいる件について（サークル「グラビティ」にて共同制作, 2020 年～・C++） |
 
 </details>
 
@@ -84,19 +84,19 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [APHRNTs_100](https://github.com/radiann-kswg/APHRNTs_100) | ナンバーテールズの「100(モモ)」と、Claude で日々の振り返りや思考整理ができるプロンプト。Misskey Bot としても動作（TypeScript・vitest） |
-| [100BeautiesLab_GeneratorsAI](https://github.com/radiann-kswg/100BeautiesLab_GeneratorsAI) | ナンバーテールズのイラストを、Gemini・OpenAI・Canva を組み合わせた 5 段階のパイプラインで生成・検査・改稿。MCP サーバとしても公開 |
-| [100BeautiesLab_ShapeChangerAI](https://github.com/radiann-kswg/100BeautiesLab_ShapeChangerAI) | 百花繚乱研究所のキャラクターの形状変化イラストを制作するワークスペース。Codex・Claude・Copilot から同じ設定で開ける |
-| [Tarot-byFateLineDealer](https://github.com/radiann-kswg/Tarot-byFateLineDealer) | 「運命線探偵78」の錦野舞によるタロット占い。Claude・Copilot・Codex・Misskey Bot の 4 つの入口が、同じ正本を実行時に読む構成 |
+| [APHRNTs_100](https://github.com/radiann-kswg/APHRNTs_100) | ナンバーテールズの「100(モモ)」と、Claude と Misskey Bot で日々の振り返りや思考整理ができるプロンプト（TypeScript・vitest, Misskey Bot版は現在開発凍結） |
+| [Tarot-byFateLineDealer](https://github.com/radiann-kswg/Tarot-byFateLineDealer) | 「運命線探偵78」の錦野舞によるタロット占い。Claude・Copilot・Codex・Misskey Bot の 4 つの入口が、同じ正本を実行時に読む構成（Misskey Bot版は現在開発凍結） |
 | [ImageFrequencyCheckerForHandmaidsVsAI](https://github.com/radiann-kswg/ImageFrequencyCheckerForHandmaidsVsAI) | 画素の周波数分布から、手描きのイラストか AI 生成画像かの判別を試みるツール |
+| [100BeautiesLab_GeneratorsAI](https://github.com/radiann-kswg/100BeautiesLab_GeneratorsAI) | ナンバーテールズのイラストを、Gemini・OpenAI・Canva を組み合わせた 5 段階のパイプラインで生成・検査・改稿。Codex・Claude・Copilot から同じ設定で開ける（開発者のデバッグ・個人目的で MCP サーバとしても活用） |
 
 <details>
-<summary>ほか 2 件</summary>
+<summary>ほか 3 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview) | GeneratorsAI と ShapeChangerAI が共有する、生成画像の検査（識別要素・左右修正・清書の採否・個数・作風）の Python パッケージ |
-| [NumberTales-MisskeyAIBot](https://github.com/radiann-kswg/NumberTales-MisskeyAIBot) | ナンバーテールズの Misskey AI Bot。GCP 上の常駐と 3 層ウォッチドッグによる自動復旧を構築（アーカイブ済み） |
+| [100BeautiesLab_ShapeChangerAI](https://github.com/radiann-kswg/100BeautiesLab_ShapeChangerAI) | 百花繚乱研究所のキャラクターの形状変化イラストを制作するワークスペース（`GeneratorsAI` と同系列） |
+| [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview) | `GeneratorsAI` と `ShapeChangerAI` が共有する、生成画像の検査（識別要素・左右修正・清書の採否・個数・作風）の Python パッケージ |
+| [NumberTales-MisskeyAIBot](https://github.com/radiann-kswg/NumberTales-MisskeyAIBot) | ナンバーテールズの Misskey AI Bot。GCP 上の常駐と 3 層ウォッチドッグによる自動復旧を構築（現在アーカイブ・開発凍結中） |
 
 </details>
 
@@ -108,14 +108,14 @@
 | --- | --- |
 | [PenchantManufacture_ImageAssets](https://github.com/radiann-kswg/PenchantManufacture_ImageAssets) | 自作の英数字フォント「PenchantManufacture」と、SNS 向けの図柄絵文字アセット集（[BOOTH](https://radiann-kswg.booth.pm/items/3960545)） |
 | [PenchantManufacture_ImagePipeline](https://github.com/radiann-kswg/PenchantManufacture_ImagePipeline) | 同フォントのグリフで、分数・根号・行列などの複数行の数式を 1 枚の画像に組版 |
-| [Secvier_ImageAssets](https://github.com/radiann-kswg/Secvier_ImageAssets) | 自作の英数字フォント「Secvier」の図柄絵文字アセット集 |
 | QuickPNG シリーズ | Web 用の縮小・圧縮や PSD のスマートオブジェクト書き出しなど、用途別に分けた画像の一括処理（[Tinize4Web](https://github.com/radiann-kswg/QuickPNG-Tinize4Web) ・ [To256Permill](https://github.com/radiann-kswg/QuickPNG-To256Permill) ・ [SmartObjectExport](https://github.com/radiann-kswg/QuickPNG-SmartObjectExport) ・ [ComplessingFixerBy325Percent](https://github.com/radiann-kswg/QuickPNG-ComplessingFixerBy325Percent)） |
 
 <details>
-<summary>ほか 1 件</summary>
+<summary>ほか 2 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
+| [Secvier_ImageAssets](https://github.com/radiann-kswg/Secvier_ImageAssets) | 自作の英数字フォント「Secvier」の図柄絵文字アセット集 |
 | [PenchantManufacture_ImageAssets-CJK](https://github.com/radiann-kswg/PenchantManufacture_ImageAssets-CJK) | PenchantManufacture と周辺アセット集の CJK 文字対応版 |
 
 </details>
@@ -127,18 +127,18 @@
 | リポジトリ | 内容 |
 | --- | --- |
 | [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) | 収集した 7400 シリーズ IC を型番ごとに整理し、機能やデータシートを記録する台帳 |
-| [quint-logic](https://github.com/radiann-kswg/quint-logic) | 五行陰陽論に着想を得た「水金土火木」の5状態を扱う、依存なしの五値論理。JavaScript と Unity C# に対応 |
 | [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
 | [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
 
 <details>
-<summary>ほか 5 件</summary>
+<summary>ほか 6 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
 | [trit-logic](https://github.com/radiann-kswg/trit-logic) | `true`・`null`（未確定）・`false` を扱う、依存なしの三値論理（Strong Kleene）。JavaScript と Unity C# に対応 |
+| [quint-logic](https://github.com/radiann-kswg/quint-logic) | 五行陰陽論「水金土火木」や平面方向「上下左右中」/「東西南北天」などの中庸値付き5状態を扱う、依存なしの五値論理。JavaScript と Unity C# に対応 |
 | [7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures) | 7400 シリーズ IC の電気電子回路の構造を、ロジックファミリ別にまとめた資料 |
 | [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
 | [RasPiLib_UnityGpio](https://github.com/radiann-kswg/RasPiLib_UnityGpio) | Unity 製の Linux ゲームから Raspberry Pi の GPIO を使うためのデーモンと SDK（設計段階） |
