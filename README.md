@@ -23,7 +23,7 @@
 
 ## 制作実績
 
-> **最近公開したもの** — [quint-logic](https://github.com/radiann-kswg/quint-logic)/[quadit-logic](https://github.com/radiann-kswg/quadit-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) ・ [trit-logic](https://github.com/radiann-kswg/trit-logic) ・ [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview)
+> **最近公開したもの** — [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)/[quadit-logic](https://github.com/radiann-kswg/quadit-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) ・ [trit-logic](https://github.com/radiann-kswg/trit-logic) ・ [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview)
 
 ### Web・データベース
 
@@ -128,18 +128,19 @@
 | --- | --- |
 | [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) | 収集した 7400 シリーズ IC を型番ごとに整理し、機能やデータシートを記録する台帳 |
 | [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
-| [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
+| [trit-logic](https://github.com/radiann-kswg/trit-logic) | `true`（真）・`null`（未確定/中庸）・`false`（偽）の3状態を扱う、依存なしの三値論理（Strong Kleene に基づく Boolean オペランド改変あり）。JavaScript と Unity C# に対応 |
+| [quint-logic](https://github.com/radiann-kswg/quint-logic) | より詳細な真偽値「真/偽,既知/未知,矛盾」や平面方向「上下左右中」/「東西南北天」, 五行陰陽論「水金土火木」などの5状態を扱う、依存なしの五値論理。JavaScript と Unity C# に対応 |
 
 <details>
 <summary>ほか 7 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [trit-logic](https://github.com/radiann-kswg/trit-logic) | `true`（真）・`null`（未確定/中庸）・`false`（偽）の3状態を扱う、依存なしの三値論理（Strong Kleene に基づく Boolean オペランド改変あり）。JavaScript と Unity C# に対応 |
+| [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
 | [quadit-logic](https://github.com/radiann-kswg/quadit-logic) | 2元的な真偽値「真/偽,どちらでも有る/どちらでも無い」や単位元「1,ω,ω²,0」, 四元数「W,X,Y,Z」, 四元素論「火水風形(火水風土)」などの4状態を扱う、依存なしの四値論理。JavaScript と Unity C# に対応 |
-| [quint-logic](https://github.com/radiann-kswg/quint-logic) | より詳細な真偽値「真/偽,既知/未知,矛盾」や平面方向「上下左右中」/「東西南北天」, 五行陰陽論「水金土火木」などの5状態を扱う、依存なしの五値論理。JavaScript と Unity C# に対応 |
+| [balanced-radix](https://github.com/radiann-kswg/balanced-radix) | 平衡基数表現（Balanced Radix Representation）を扱う、依存なしの演算論理ライブラリ。JavaScript と Unity C# に対応 |
 | [7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures) | 7400 シリーズ IC の電気電子回路の構造を、ロジックファミリ別にまとめた資料 |
 | [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
 | [RasPiLib_UnityGpio](https://github.com/radiann-kswg/RasPiLib_UnityGpio) | Unity 製の Linux ゲームから Raspberry Pi の GPIO を使うためのデーモンと SDK（設計段階） |
