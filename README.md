@@ -23,7 +23,7 @@
 
 ## 制作実績
 
-> **最近公開したもの** — [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure) ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 2 件](#vrchat-ワールド)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
+> **最近公開したもの** — [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure) ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 2 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
 
 ### Web・データベース
 
@@ -57,7 +57,6 @@
 | [QuaternionViewer](https://github.com/radiann-kswg/QuaternionViewer) | 3D の回転を表すクォータニオンを、モデルを回しながら学べる「クォータニオン儀」（[unityroom](https://unityroom.com/games/quaternion-globe)） |
 | [ActorExplorerTRPG](https://github.com/radiann-kswg/ActorExplorerTRPG) | AI をゲームマスターにして一人で遊べる TRPG フレームワーク。ルールブックとシナリオは JSON で差し替え可能 |
 | [AstroScope](https://github.com/radiann-kswg/AstroScope) | 西洋占星術と東洋占星術（九星気学・旧暦）の占術盤を切り替えて、日時を前後させながら確かめられるツール（[unityroom](https://unityroom.com/games/astroscope-the-astrology-engine)） |
-| [VRCShader_ShapeChange](https://github.com/radiann-kswg/VRCShader_ShapeChange) | アバターを立方体・球・円柱など 16 種類の形に変える VRChat 向けシェーダー（VCC / ALCOM 対応） |
 | [RouletteSphereChaser](https://github.com/radiann-kswg/RouletteSphereChaser) | Blender と Unity 6 を MCP で AI に操作させて作った、観賞用のボール抽選機 |
 
 <details>
@@ -78,7 +77,9 @@
 
 ゲームジャムには 2021 年から 5 回、チームで参加しています（[孤高の剣聖](https://unityroom.com/games/kokounokensei) ・ [±5（GGJ 2022）のリメイク紹介](https://www.numbertales-radiann.com/news/news202206_sxg2022.html) ・ [Monkey-to-Human（GGJ 2023・2D版）](https://unityroom.com/games/monkey-to-human-2d) ・ [EX-CLEAN](https://unityroom.com/games/saikyogamejam2023c) ・ [Bubble Crab](https://unityroom.com/games/bubblecrab)）。
 
-#### VRChat ワールド
+### VRChat
+
+#### ワールド
 
 > リンクを知っている人だけが閲覧できる限定公開です。
 
@@ -86,6 +87,12 @@
 | --- | --- |
 | [7400 シリーズ IC ショールーム](https://vrchat.com/home/world/wrld_73cbc541-fe4e-4240-a223-2687be5748ae) | 7400 シリーズ IC を VRChat で触れる 3 階建ての展示。1 階で 74x00 の NAND をスイッチと LED で試し、2 階で 74x153・74x244・74x273・74x161 の動作を仮想実演で確認し、3 階で図解展示室・PCBA 標本室・回路資料棚を見て回れる |
 | [MultiValueLogic 多値論理科学館](https://vrchat.com/home/world/wrld_9ec21691-7082-486c-80fb-dd223316a031) | n 値論理を VRChat で学べる 3 階建ての科学館。1 階で値を選び、2 階で強・弱 Kleene など規則を替え、3 階で演算と故障を追う。展示で紹介する公開パッケージ（[trit-logic](https://github.com/radiann-kswg/trit-logic) から [balanced-radix](https://github.com/radiann-kswg/balanced-radix) まで）の配布元も掲示 |
+
+#### アバター・シェーダー
+
+| リポジトリ | 内容 |
+| --- | --- |
+| [VRCShader_ShapeChange](https://github.com/radiann-kswg/VRCShader_ShapeChange) | アバターを立方体・球・円柱など 16 種類の形に変える VRChat 向けシェーダー（VCC / ALCOM 対応） |
 
 ### AI・Bot・画像生成
 
@@ -142,7 +149,7 @@
 | [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
 | [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
 
-7400 シリーズの資料を VRChat で見て回れる[ワールド](#vrchat-ワールド)もあります（リンクを知っている人のみ閲覧可）。
+7400 シリーズの資料を VRChat で見て回れる[ワールド](#vrchat)もあります（リンクを知っている人のみ閲覧可）。
 
 #### そのほかのハードウェア・論理
 
