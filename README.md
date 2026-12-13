@@ -79,7 +79,7 @@
 
 ### VRChat
 
-<img src="assets/headers/03-vrchat.webp" width="100%" alt="7400シリーズICのショールーム案内図、六色の輪の相性図、形状変化シェーダーの比較">
+<img src="assets/headers/03-vrchat.webp" width="100%" alt="7400シリーズICショールームと多値論理科学館のワールド内の様子、形状変化シェーダーの比較">
 
 #### ワールド
 
