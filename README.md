@@ -98,7 +98,7 @@
 
 ### AI・Bot・画像生成
 
-<img src="assets/headers/04-ai-bot.webp" width="100%" alt="5段階の画像生成パイプラインの構成と、Misskey Bot「100(モモ)」のコアフォルダ姿">
+<img src="assets/headers/04-ai-bot.webp" width="100%" alt="5段階の画像生成パイプラインの構成と、Misskey Bot「100(モモ)」のプロフィール画面">
 
 | リポジトリ | 内容 |
 | --- | --- |
