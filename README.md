@@ -137,10 +137,7 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) | 収集した 7400 シリーズ IC を型番ごとに整理し、機能やデータシートを記録する台帳 |
-| [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection) | CMOS 4000 シリーズ（4000B・4000UB、4500 番台、40100 番台）の IC を、型番ひとつから機能・レア度・メーカー資料の出典・74 系の対応品までたどれる収集データベース |
-| [7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures) | 7400 シリーズ IC の電気電子回路の構造を、ロジックファミリ別にまとめた資料 |
-| [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure) | 4000 シリーズ IC の内部構造を、ゲートの組み方とトランジスタの組み方の 2 段階で読む資料。図は一次資料から KiCad で描き直し、接続をスクリプトで照合 |
+| 7400・4000 シリーズ IC 資料 | 集めたロジック IC を型番ごとに整理して機能・データシート・入手のしやすさを記録する「収集台帳」と、内部のゲートやトランジスタの組み方を図で読む「回路構造」の資料。74 系の台帳と 4000 系の台帳は対応品でつなぎ、型番から台帳と構造資料を行き来できる（収集台帳：[7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection)（7400 系） ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection)（CMOS 4000 系）／回路構造：[7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures)（7400 系） ・ [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure)（CMOS 4000 系）） |
 | [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
 | [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
 | [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
