@@ -27,7 +27,7 @@
 
 ### Web・データベース
 
-<img src="assets/headers/web-database.webp" width="100%" alt="公式サイト3つの画面（ナンバーテールズ・運命線探偵78・獣爾騎兵）">
+<img src="assets/headers/01-web-database.webp" width="100%" alt="公式サイト3つの画面（ナンバーテールズ・運命線探偵78・獣爾騎兵）">
 
 | リポジトリ | 内容 |
 | --- | --- |
@@ -49,7 +49,7 @@
 
 ### Unity・3DCG
 
-<img src="assets/headers/game-asset.webp" width="100%" alt="観賞用ボール抽選機のコース、クォータニオン儀、日の出・日没を再現する地球儀">
+<img src="assets/headers/02-game-asset.webp" width="100%" alt="観賞用ボール抽選機の全景、クォータニオン儀、日の出・日没を再現する地球儀">
 
 | リポジトリ | 内容 |
 | --- | --- |
@@ -79,7 +79,7 @@
 
 ### VRChat
 
-<img src="assets/headers/vrchat.webp" width="100%" alt="7400シリーズICのショールーム案内図、六色の輪の相性図、形状変化シェーダーの比較">
+<img src="assets/headers/03-vrchat.webp" width="100%" alt="7400シリーズICのショールーム案内図、六色の輪の相性図、形状変化シェーダーの比較">
 
 #### ワールド
 
@@ -98,7 +98,7 @@
 
 ### AI・Bot・画像生成
 
-<img src="assets/headers/ai-bot.webp" width="100%" alt="5段階の画像生成パイプラインの構成と、Misskey Bot「100(モモ)」のプロフィール画面">
+<img src="assets/headers/04-ai-bot.webp" width="100%" alt="5段階の画像生成パイプラインの構成と、Misskey Bot「100(モモ)」のプロフィール画面">
 
 | リポジトリ | 内容 |
 | --- | --- |
@@ -120,7 +120,7 @@
 
 ### フォント・画像処理
 
-<img src="assets/headers/font-image.webp" width="100%" alt="PenchantManufacture で組んだ数式、同フォントの見本、Secvier の図柄絵文字">
+<img src="assets/headers/05-font-image.webp" width="100%" alt="PenchantManufacture で組んだ数式、同フォントの見本、Secvier の図柄絵文字">
 
 | リポジトリ | 内容 |
 | --- | --- |
@@ -140,7 +140,7 @@
 
 ### ハードウェア・論理設計
 
-<img src="assets/headers/hardware-logic.webp" width="100%" alt="収集した7400シリーズIC、Bi-Quinary の2+5線表示、Ulanzi TC002 の表示見本">
+<img src="assets/headers/06-hardware-logic.webp" width="100%" alt="収集した7400シリーズIC、Bi-Quinary の2+5線表示、Ulanzi TC002 の表示見本">
 
 #### ロジック IC（7400・4000 シリーズ）
 
