@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
   <title id="t">ラジアン(柏木主税) / RadianN_kswg</title>
-  <desc id="d">計測コンソール風のバナー。十進の7を陰陽2本と五行5本のランプで示すパネル付き。</desc>
+  <desc id="d">計測コンソール風のバナー。Web・データベース、Unity・3DCG、VRChat、AI・Bot・画像生成、フォント・画像処理、ハードウェア・論理設計の6分野を並べたパネル付き。</desc>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#00677b" stroke-opacity=".08"/>
@@ -27,47 +27,57 @@
   <rect x="1" y="1" width="1198" height="298" rx="14" fill="none" stroke="#bed2dd" stroke-width="2"/>
 
   <!-- 左：名前と肩書き -->
-  <g transform="translate(64 0)">
-    <text class="mono" x="0" y="78" font-size="15" letter-spacing="3" fill="#00677b">RADIANN_KSWG // 100BEAUTIESLAB.</text>
-    <text x="-2" y="140" font-size="52" font-weight="700" fill="#142f46">ラジアン(柏木主税)</text>
-    <text x="0" y="182" font-size="20" fill="#406079">一次創作サークル「百花繚乱研究所」サークル主</text>
-    <line x1="0" y1="210" x2="56" y2="210" stroke="#00677b" stroke-width="3"/>
-    <text class="mono" x="0" y="244" font-size="15" fill="#506677">WEB · UNITY · AI · FONT · HARDWARE</text>
+  <g transform="translate(62 0)">
+    <text class="mono" x="0" y="70" font-size="15" letter-spacing="2.4" fill="#00677b">RADIANN_KSWG // 100BEAUTIESLAB.</text>
+    <text x="-2" y="135" font-size="44" font-weight="700" fill="#142f46">ラジアン(柏木主税)</text>
+    <text x="0" y="173" font-size="19" fill="#406079">一次創作サークル「百花繚乱研究所」サークル主</text>
+    <line x1="0" y1="201" x2="56" y2="201" stroke="#00677b" stroke-width="3"/>
+    <text x="0" y="238" font-size="13.5" fill="#506677">創作を続けるうえで困ったことを、自分で道具にして解決しています。</text>
   </g>
 
-  <!-- 右：Bi-Quinary 表示パネル（十進の 7 = 日・土） -->
-  <g transform="translate(780 52)">
-    <rect width="356" height="196" rx="10" fill="#ffffff" stroke="#bed2dd"/>
-    <text class="mono" x="20" y="32" font-size="12" letter-spacing="2" fill="#506677">BI-QUINARY  d = 5Y + X</text>
-    <text class="mono" x="336" y="32" font-size="12" text-anchor="end" fill="#00677b">CH.07</text>
-    <line x1="20" y1="46" x2="336" y2="46" stroke="#bed2dd"/>
-
-    <text class="mono" x="20" y="84" font-size="11" fill="#506677">Y</text>
-    <g font-size="13" text-anchor="middle">
-      <circle cx="62" cy="80" r="11" fill="none" stroke="#bed2dd" stroke-width="2"/>
-      <text x="62" y="110" fill="#506677">月</text>
-      <circle cx="104" cy="80" r="11" fill="#00677b"/>
-      <circle cx="104" cy="80" r="17" fill="none" stroke="#00677b" stroke-opacity=".25" stroke-width="4"/>
-      <text x="104" y="110" fill="#142f46" font-weight="700">日</text>
+  <!-- 右：開発分野の6パネル -->
+  <g>
+    <g transform="translate(540 42)">
+      <rect x=".5" y=".5" width="200.5" height="102" rx="9" fill="#ffffff" stroke="#bed2dd"/>
+      <text class="mono" x="13" y="29" font-size="14" font-weight="700" fill="#00677b">01</text>
+      <g transform="translate(162.5 12) scale(1.0833)" fill="none" stroke="#00677b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18"/><ellipse cx="17" cy="15" rx="3" ry="1.2"/><path d="M14 15v3c0 .7 1.3 1.2 3 1.2s3-.5 3-1.2v-3"/></g>
+      <text x="13" y="70" font-size="15" font-weight="700" fill="#142f46">Web・データベース</text>
+      <text class="mono" x="13" y="88" font-size="10.5" letter-spacing=".6" fill="#506677">SITE · JSON DB</text>
     </g>
-
-    <text class="mono" x="20" y="150" font-size="11" fill="#506677">X</text>
-    <g font-size="13" text-anchor="middle">
-      <circle cx="62" cy="146" r="11" fill="none" stroke="#bed2dd" stroke-width="2"/>
-      <text x="62" y="176" fill="#506677">木</text>
-      <circle cx="104" cy="146" r="11" fill="none" stroke="#bed2dd" stroke-width="2"/>
-      <text x="104" y="176" fill="#506677">火</text>
-      <circle cx="146" cy="146" r="11" fill="#00677b"/>
-      <circle cx="146" cy="146" r="17" fill="none" stroke="#00677b" stroke-opacity=".25" stroke-width="4"/>
-      <text x="146" y="176" fill="#142f46" font-weight="700">土</text>
-      <circle cx="188" cy="146" r="11" fill="none" stroke="#bed2dd" stroke-width="2"/>
-      <text x="188" y="176" fill="#506677">金</text>
-      <circle cx="230" cy="146" r="11" fill="none" stroke="#bed2dd" stroke-width="2"/>
-      <text x="230" y="176" fill="#506677">水</text>
+    <g transform="translate(752.5 42)">
+      <rect x=".5" y=".5" width="200.5" height="102" rx="9" fill="#ffffff" stroke="#bed2dd"/>
+      <text class="mono" x="13" y="29" font-size="14" font-weight="700" fill="#00677b">02</text>
+      <g transform="translate(162.5 12) scale(1.0833)" fill="none" stroke="#00677b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5"/><path d="M12 12v9"/></g>
+      <text x="13" y="70" font-size="15" font-weight="700" fill="#142f46">Unity・3DCG</text>
+      <text class="mono" x="13" y="88" font-size="10.5" letter-spacing=".6" fill="#506677">UNITY · BLENDER</text>
     </g>
-
-    <line x1="262" y1="62" x2="262" y2="180" stroke="#bed2dd"/>
-    <text class="mono" x="300" y="146" font-size="76" font-weight="700" text-anchor="middle" fill="#142f46">7</text>
-    <text class="mono" x="300" y="176" font-size="11" text-anchor="middle" fill="#506677">DEC</text>
+    <g transform="translate(965 42)">
+      <rect x=".5" y=".5" width="200.5" height="102" rx="9" fill="#ffffff" stroke="#bed2dd"/>
+      <text class="mono" x="13" y="29" font-size="14" font-weight="700" fill="#00677b">03</text>
+      <g transform="translate(162.5 12) scale(1.0833)" fill="none" stroke="#00677b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3h-3l-3-2-3 2H6a3 3 0 0 1-3-3z"/><circle cx="8" cy="11" r="1.6"/><circle cx="16" cy="11" r="1.6"/></g>
+      <text x="13" y="70" font-size="15" font-weight="700" fill="#142f46">VRChat</text>
+      <text class="mono" x="13" y="88" font-size="10.5" letter-spacing=".6" fill="#506677">3 WORLDS · SHADER</text>
+    </g>
+    <g transform="translate(540 156)">
+      <rect x=".5" y=".5" width="200.5" height="102" rx="9" fill="#ffffff" stroke="#bed2dd"/>
+      <text class="mono" x="13" y="29" font-size="14" font-weight="700" fill="#00677b">04</text>
+      <g transform="translate(162.5 12) scale(1.0833)" fill="none" stroke="#00677b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V5"/><circle cx="12" cy="4" r="1"/><circle cx="9.5" cy="13" r="1.2"/><circle cx="14.5" cy="13" r="1.2"/><path d="M10 16.5h4"/></g>
+      <text x="13" y="70" font-size="15" font-weight="700" fill="#142f46">AI・Bot・画像生成</text>
+      <text class="mono" x="13" y="88" font-size="10.5" letter-spacing=".6" fill="#506677">PIPELINE · MISSKEY BOT</text>
+    </g>
+    <g transform="translate(752.5 156)">
+      <rect x=".5" y=".5" width="200.5" height="102" rx="9" fill="#ffffff" stroke="#bed2dd"/>
+      <text class="mono" x="13" y="29" font-size="14" font-weight="700" fill="#00677b">05</text>
+      <g transform="translate(162.5 12) scale(1.0833)" fill="none" stroke="#00677b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19L9.5 5h1L16 19"/><path d="M6.3 14h7.4"/><rect x="15" y="4" width="6" height="6" rx="1"/><path d="M15 8.5l2-1.8 1.5 1.3L21 6"/></g>
+      <text x="13" y="70" font-size="15" font-weight="700" fill="#142f46">フォント・画像処理</text>
+      <text class="mono" x="13" y="88" font-size="10.5" letter-spacing=".6" fill="#506677">FONT · QUICKPNG</text>
+    </g>
+    <g transform="translate(965 156)">
+      <rect x=".5" y=".5" width="200.5" height="102" rx="9" fill="#ffffff" stroke="#bed2dd"/>
+      <text class="mono" x="13" y="29" font-size="14" font-weight="700" fill="#00677b">06</text>
+      <g transform="translate(162.5 12) scale(1.0833)" fill="none" stroke="#00677b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="5" width="10" height="14" rx="1.5"/><path d="M7 8H4M7 12H4M7 16H4M20 8h-3M20 12h-3M20 16h-3"/><path d="M11 5a1 1 0 0 0 2 0"/></g>
+      <text x="13" y="70" font-size="15" font-weight="700" fill="#142f46">ハードウェア・論理設計</text>
+      <text class="mono" x="13" y="88" font-size="10.5" letter-spacing=".6" fill="#506677">7400 · CPU · N-VALUED</text>
+    </g>
   </g>
 </svg>

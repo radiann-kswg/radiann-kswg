@@ -23,7 +23,7 @@
 
 ## 制作実績
 
-> **最近公開したもの** — [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure) ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 2 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
+> **最近公開したもの** — [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure) ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
 
 ### Web・データベース
 
@@ -79,7 +79,7 @@
 
 ### VRChat
 
-<img src="assets/headers/03-vrchat.webp" width="100%" alt="7400シリーズICショールームと多値論理科学館のワールド内の様子、形状変化シェーダーの比較">
+<img src="assets/headers/03-vrchat.webp" width="100%" alt="7400シリーズICショールーム、多値論理科学館、8点のひみつ（レトロコンピュータ博物館）のワールド内の様子">
 
 #### ワールド
 
@@ -89,6 +89,7 @@
 | --- | --- |
 | [7400 シリーズ IC ショールーム](https://vrchat.com/home/world/wrld_73cbc541-fe4e-4240-a223-2687be5748ae) | 7400 シリーズ IC を VRChat で触れる 3 階建ての展示。1 階で 74x00 の NAND をスイッチと LED で試し、2 階で 74x153・74x244・74x273・74x161 の動作を仮想実演で確認し、3 階で図解展示室・PCBA 標本室・回路資料棚を見て回れる |
 | [MultiValueLogic 多値論理科学館](https://vrchat.com/home/world/wrld_9ec21691-7082-486c-80fb-dd223316a031) | n 値論理を VRChat で学べる 3 階建ての科学館。1 階で値を選び、2 階で強・弱 Kleene など規則を替え、3 階で演算と故障を追う。展示で紹介する公開パッケージ（[trit-logic](https://github.com/radiann-kswg/trit-logic) から [balanced-radix](https://github.com/radiann-kswg/balanced-radix) まで）の配布元も掲示 |
+| [8点のひみつ（レトロコンピュータ博物館）](https://vrchat.com/home/world/wrld_f1077900-77a3-460a-96c8-f52e0c4f39ac) | コンピュータ黎明期の CPU に触れるワールド。大部屋で星を 4 個受けると 8 が灯り、自作 CPU の Libra と NLP-16A が同じ 8 をどう作るかを比べられる。そこから数の書き方を変える部屋と、回路の部品をつなぐ部屋へ進める |
 
 #### アバター・シェーダー
 
