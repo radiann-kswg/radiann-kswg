@@ -23,7 +23,7 @@
 
 ## 制作実績
 
-> **最近公開したもの** — [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) ・ [trit-logic](https://github.com/radiann-kswg/trit-logic) ・ [100BeautiesLab_VisionReview](https://github.com/radiann-kswg/100BeautiesLab_VisionReview)
+> **最近公開したもの** — [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure) ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 2 件](#vrchat-ワールド)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
 
 ### Web・データベース
 
@@ -78,6 +78,15 @@
 
 ゲームジャムには 2021 年から 5 回、チームで参加しています（[孤高の剣聖](https://unityroom.com/games/kokounokensei) ・ [±5（GGJ 2022）のリメイク紹介](https://www.numbertales-radiann.com/news/news202206_sxg2022.html) ・ [Monkey-to-Human（GGJ 2023・2D版）](https://unityroom.com/games/monkey-to-human-2d) ・ [EX-CLEAN](https://unityroom.com/games/saikyogamejam2023c) ・ [Bubble Crab](https://unityroom.com/games/bubblecrab)）。
 
+#### VRChat ワールド
+
+> リンクを知っている人だけが閲覧できる限定公開です。
+
+| ワールド | 内容 |
+| --- | --- |
+| [7400 シリーズ IC ショールーム](https://vrchat.com/home/world/wrld_73cbc541-fe4e-4240-a223-2687be5748ae) | 7400 シリーズ IC を VRChat で触れる 3 階建ての展示。1 階で 74x00 の NAND をスイッチと LED で試し、2 階で 74x153・74x244・74x273・74x161 の動作を仮想実演で確認し、3 階で図解展示室・PCBA 標本室・回路資料棚を見て回れる |
+| [MultiValueLogic 多値論理科学館](https://vrchat.com/home/world/wrld_9ec21691-7082-486c-80fb-dd223316a031) | n 値論理を VRChat で学べる 3 階建ての科学館。1 階で値を選び、2 階で強・弱 Kleene など規則を替え、3 階で演算と故障を追う。展示で紹介する公開パッケージ（[trit-logic](https://github.com/radiann-kswg/trit-logic) から [balanced-radix](https://github.com/radiann-kswg/balanced-radix) まで）の配布元も掲示 |
+
 ### AI・Bot・画像生成
 
 <img src="assets/headers/ai-bot.webp" width="100%" alt="5段階の画像生成パイプラインの構成と、Misskey Bot「100(モモ)」のプロフィール画面">
@@ -124,22 +133,33 @@
 
 <img src="assets/headers/hardware-logic.webp" width="100%" alt="収集した7400シリーズIC、Bi-Quinary の2+5線表示、Ulanzi TC002 の表示見本">
 
+#### ロジック IC（7400・4000 シリーズ）
+
 | リポジトリ | 内容 |
 | --- | --- |
 | [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) | 収集した 7400 シリーズ IC を型番ごとに整理し、機能やデータシートを記録する台帳 |
+| [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection) | CMOS 4000 シリーズ（4000B・4000UB、4500 番台、40100 番台）の IC を、型番ひとつから機能・レア度・メーカー資料の出典・74 系の対応品までたどれる収集データベース |
+| [7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures) | 7400 シリーズ IC の電気電子回路の構造を、ロジックファミリ別にまとめた資料 |
+| [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure) | 4000 シリーズ IC の内部構造を、ゲートの組み方とトランジスタの組み方の 2 段階で読む資料。図は一次資料から KiCad で描き直し、接続をスクリプトで照合 |
 | [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
+| [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
+| [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
+
+7400 シリーズの資料を VRChat で見て回れる[ワールド](#vrchat-ワールド)もあります（リンクを知っている人のみ閲覧可）。
+
+#### そのほかのハードウェア・論理
+
+| リポジトリ | 内容 |
+| --- | --- |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
 | n 値論理シリーズ | 3〜7 値の多値論理と平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（[trit-logic](https://github.com/radiann-kswg/trit-logic)（3 値） ・ [quadit-logic](https://github.com/radiann-kswg/quadit-logic)（4 値） ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)（5 値） ・ [sext-logic](https://github.com/radiann-kswg/sext-logic)（6 値） ・ [sept-logic](https://github.com/radiann-kswg/sept-logic)（7 値） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)（平衡 n 進演算）） |
 
 <details>
-<summary>ほか 5 件</summary>
+<summary>ほか 2 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
-| [7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures) | 7400 シリーズ IC の電気電子回路の構造を、ロジックファミリ別にまとめた資料 |
-| [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
 | [RasPiLib_UnityGpio](https://github.com/radiann-kswg/RasPiLib_UnityGpio) | Unity 製の Linux ゲームから Raspberry Pi の GPIO を使うためのデーモンと SDK（設計段階） |
 | [RasPiOS_GadgetMonitor](https://github.com/radiann-kswg/RasPiOS_GadgetMonitor) | Raspberry Pi 4B をデスクトップ PC の稼働率モニターにする独自 OS イメージ |
 
