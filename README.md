@@ -49,7 +49,7 @@
 
 ### Unity・3DCG
 
-<img src="assets/headers/unity-3dcg.webp" width="100%" alt="観賞用ボール抽選機のコース、クォータニオン儀、形状変化シェーダーの比較">
+<img src="assets/headers/game-asset.webp" width="100%" alt="観賞用ボール抽選機のコース、クォータニオン儀、日の出・日没を再現する地球儀">
 
 | リポジトリ | 内容 |
 | --- | --- |
@@ -78,6 +78,8 @@
 ゲームジャムには 2021 年から 5 回、チームで参加しています（[孤高の剣聖](https://unityroom.com/games/kokounokensei) ・ [±5（GGJ 2022）のリメイク紹介](https://www.numbertales-radiann.com/news/news202206_sxg2022.html) ・ [Monkey-to-Human（GGJ 2023・2D版）](https://unityroom.com/games/monkey-to-human-2d) ・ [EX-CLEAN](https://unityroom.com/games/saikyogamejam2023c) ・ [Bubble Crab](https://unityroom.com/games/bubblecrab)）。
 
 ### VRChat
+
+<img src="assets/headers/vrchat.webp" width="100%" alt="7400シリーズICのショールーム案内図、六色の輪の相性図、形状変化シェーダーの比較">
 
 #### ワールド
 
