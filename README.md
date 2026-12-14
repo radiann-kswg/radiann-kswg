@@ -23,7 +23,7 @@
 
 ## 制作実績
 
-> **最近公開したもの** — [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure) ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
+> **最近公開したもの** — [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
 
 ### Web・データベース
 
@@ -160,7 +160,7 @@
 | --- | --- |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
-| n 値論理シリーズ | 3〜7 値の多値論理と平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（[trit-logic](https://github.com/radiann-kswg/trit-logic)（3 値） ・ [quadit-logic](https://github.com/radiann-kswg/quadit-logic)（4 値） ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)（5 値） ・ [sext-logic](https://github.com/radiann-kswg/sext-logic)（6 値） ・ [sept-logic](https://github.com/radiann-kswg/sept-logic)（7 値） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)（平衡 n 進演算）） |
+| n 値論理シリーズ | 応用的な桁論理や 3〜7 値の多値論理・平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（[bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat)（2 値応用） ・ [trit-logic](https://github.com/radiann-kswg/trit-logic)（3 値） ・ [quadit-logic](https://github.com/radiann-kswg/quadit-logic)（4 値） ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)（5 値） ・ [sext-logic](https://github.com/radiann-kswg/sext-logic)（6 値） ・ [sept-logic](https://github.com/radiann-kswg/sept-logic)（7 値） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)（平衡 n 進演算）） |
 
 <details>
 <summary>ほか 2 件</summary>
