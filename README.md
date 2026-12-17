@@ -173,6 +173,8 @@
 
 ### 自作CPU
 
+<img src="assets/headers/07-homemade-cpu.webp" width="100%" alt="7400sCCP8 のデータの流れ、X5Y2DP の最小データパス、7400SeriesEmulator の 3 ビットカウンタの波形">
+
 集めたロジック IC で組む自作 CPU と、その動作を確かめるシミュレーターです。
 
 | リポジトリ | 内容 |
