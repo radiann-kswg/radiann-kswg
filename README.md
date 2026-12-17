@@ -125,7 +125,7 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [PenchantManufacture_ImageAssets](https://github.com/radiann-kswg/PenchantManufacture_ImageAssets) | 自作の英数字フォント「PenchantManufacture」と、SNS 向けの図柄絵文字アセット集（[BOOTH](https://radiann-kswg.booth.pm/items/3960545)） |
+| [PenchantManufacture_ImageAssets](https://github.com/radiann-kswg/PenchantManufacture_ImageAssets) | 工業・情報工学向けの烙印モチーフとして作った自作の英数字フォント「PenchantManufacture」と、SNS 向けの図柄絵文字アセット集（[BOOTH](https://radiann-kswg.booth.pm/items/3960545)） |
 | [PenchantManufacture_ImagePipeline](https://github.com/radiann-kswg/PenchantManufacture_ImagePipeline) | 同フォントのグリフで、分数・根号・行列などの複数行の数式を 1 枚の画像に組版 |
 | QuickPNG シリーズ | Web 用の縮小・圧縮や PSD のスマートオブジェクト書き出しなど、用途別に分けた画像の一括処理（[Tinize4Web](https://github.com/radiann-kswg/QuickPNG-Tinize4Web) ・ [To256Permill](https://github.com/radiann-kswg/QuickPNG-To256Permill) ・ [SmartObjectExport](https://github.com/radiann-kswg/QuickPNG-SmartObjectExport) ・ [ComplessingFixerBy325Percent](https://github.com/radiann-kswg/QuickPNG-ComplessingFixerBy325Percent)） |
 
@@ -138,6 +138,8 @@
 | [PenchantManufacture_ImageAssets-CJK](https://github.com/radiann-kswg/PenchantManufacture_ImageAssets-CJK) | PenchantManufacture と周辺アセット集の CJK 文字対応版 |
 
 </details>
+
+PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）は、製品サイト「[ラストラステクニカ・インストゥルメント](https://lustrous-tech.radiann6631.net/)」では系列「PenchantManufacture」として案内しています。
 
 ### ハードウェア・論理設計
 
