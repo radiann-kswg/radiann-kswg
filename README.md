@@ -141,7 +141,7 @@
 
 ### ハードウェア・論理設計
 
-<img src="assets/headers/06-hardware-logic.webp" width="100%" alt="収集した7400シリーズIC、Bi-Quinary の2+5線表示、Ulanzi TC002 の表示見本">
+<img src="assets/headers/06-hardware-logic.webp" width="100%" alt="収集した7400シリーズIC、74x00（NAND）の機能モデル、Ulanzi TC002 の表示見本">
 
 #### ロジック IC（7400・4000 シリーズ・7Vn4）
 
