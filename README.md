@@ -143,15 +143,12 @@
 
 <img src="assets/headers/06-hardware-logic.webp" width="100%" alt="収集した7400シリーズIC、Bi-Quinary の2+5線表示、Ulanzi TC002 の表示見本">
 
-#### ロジック IC（7400・4000 シリーズ）
+#### ロジック IC（7400・4000 シリーズ・7Vn4）
 
 | リポジトリ | 内容 |
 | --- | --- |
 | 7400・4000 シリーズ IC 資料 | 集めたロジック IC を型番ごとに整理して機能・データシート・入手のしやすさを記録する「収集台帳」と、内部のゲートやトランジスタの組み方を図で読む「回路構造」の資料。74 系の台帳と 4000 系の台帳は対応品でつなぎ、型番から台帳と構造資料を行き来できる（収集台帳：[7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection)（7400 系） ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection)（CMOS 4000 系）／回路構造：[7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures)（7400 系） ・ [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure)（CMOS 4000 系）） |
-| [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
-| [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) | 7400 系・CMOS 4000 系の論理回路と、自作 CPU（7400sCCP8・X5Y2DP など 4 機種）の動作を確かめるシミュレーター。ブラウザで信号が伝わる順番を追い、Digital で命令列を実行して期待値と照合する（実機での電圧・遅延は未検証） |
-| [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
-| [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
+| [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（[自作CPU「X5Y2DP」](#自作cpu)の上流） |
 | 多値論理 DIP IC「7Vn4」 | 3 値（0V・5V・10V）・4 値（0V・4V・8V・12V）・5 値（0V・3V・6V・9V・12V）の論理 IC を、7400 シリーズのような DIP 互換の基板部品として設計する構想。3 値を先行し、4 値は別規格として続ける。現在は試作設計の段階で、数値は設計目標。5 値は仕様と基板設計がこれから（[3 値 7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) ・ [4 値 7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent) ・ [5 値 7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)） |
 
 これらの製品の一覧と、型番から IC を探せる[IC図鑑](https://lustrous-tech.radiann6631.net/ic/)は、製品サイト「[ラストラステクニカ・インストゥルメント](https://lustrous-tech.radiann6631.net/)」にまとめています。7400 シリーズの資料を VRChat で見て回れる[ワールド](#vrchat)もあります（リンクを知っている人のみ閲覧可）。
@@ -173,6 +170,16 @@
 | [RasPiOS_GadgetMonitor](https://github.com/radiann-kswg/RasPiOS_GadgetMonitor) | Raspberry Pi 4B をデスクトップ PC の稼働率モニターにする独自 OS イメージ |
 
 </details>
+
+### 自作CPU
+
+集めたロジック IC で組む自作 CPU と、その動作を確かめるシミュレーターです。
+
+| リポジトリ | 内容 |
+| --- | --- |
+| [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
+| [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
+| [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) | 7400 系・CMOS 4000 系の論理回路と、自作 CPU（7400sCCP8・X5Y2DP など 4 機種）の動作を確かめるシミュレーター。ブラウザで信号が伝わる順番を追い、Digital で命令列を実行して期待値と照合する（実機での電圧・遅延は未検証） |
 
 ---
 
