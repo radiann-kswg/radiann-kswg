@@ -23,7 +23,7 @@
 
 ## 制作実績
 
-> **最近公開したもの** — [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
+> **最近公開したもの** — 7V34/7V44（[3値](https://github.com/radiann-kswg/7V3400SeriesDIPComponent)・[4値](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)） ・ [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
 
 ### Web・データベース
 
@@ -152,6 +152,7 @@
 | [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) | 7400 系・CMOS 4000 系の論理回路と、自作 CPU（7400sCCP8・X5Y2DP など 4 機種）の動作を確かめるシミュレーター。ブラウザで信号が伝わる順番を追い、Digital で命令列を実行して期待値と照合する（実機での電圧・遅延は未検証） |
 | [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
 | [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
+| 多値論理 DIP IC「7Vx4」 | 3 値（0V・5V・10V）と 4 値（0V・4V・8V・12V）の論理 IC を、7400 シリーズのような DIP 互換の基板部品として設計する構想。3 値を先行し、4 値は別規格として続ける。現在は試作設計の段階で、数値は設計目標（[3 値 7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) ・ [4 値 7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)） |
 
 これらの製品の一覧と、型番から IC を探せる[IC図鑑](https://lustrous-tech.radiann6631.net/ic/)は、製品サイト「[ラストラステクニカ・インストゥルメント](https://lustrous-tech.radiann6631.net/)」にまとめています。7400 シリーズの資料を VRChat で見て回れる[ワールド](#vrchat)もあります（リンクを知っている人のみ閲覧可）。
 
