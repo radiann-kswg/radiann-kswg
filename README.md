@@ -23,7 +23,7 @@
 
 ## 制作実績
 
-> **最近公開したもの** — [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
+> **最近公開したもの** — [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
 
 ### Web・データベース
 
@@ -149,10 +149,11 @@
 | --- | --- |
 | 7400・4000 シリーズ IC 資料 | 集めたロジック IC を型番ごとに整理して機能・データシート・入手のしやすさを記録する「収集台帳」と、内部のゲートやトランジスタの組み方を図で読む「回路構造」の資料。74 系の台帳と 4000 系の台帳は対応品でつなぎ、型番から台帳と構造資料を行き来できる（収集台帳：[7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection)（7400 系） ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection)（CMOS 4000 系）／回路構造：[7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures)（7400 系） ・ [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure)（CMOS 4000 系）） |
 | [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
+| [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) | 7400 系・CMOS 4000 系の論理回路と、自作 CPU（7400sCCP8・X5Y2DP など 4 機種）の動作を確かめるシミュレーター。ブラウザで信号が伝わる順番を追い、Digital で命令列を実行して期待値と照合する（実機での電圧・遅延は未検証） |
 | [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
 | [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（上記 CPU の上流） |
 
-7400 シリーズの資料を VRChat で見て回れる[ワールド](#vrchat)もあります（リンクを知っている人のみ閲覧可）。
+これらの製品の一覧と、型番から IC を探せる[IC図鑑](https://lustrous-tech.radiann6631.net/ic/)は、製品サイト「[ラストラステクニカ・インストゥルメント](https://lustrous-tech.radiann6631.net/)」にまとめています。7400 シリーズの資料を VRChat で見て回れる[ワールド](#vrchat)もあります（リンクを知っている人のみ閲覧可）。
 
 #### そのほかのハードウェア・論理
 
