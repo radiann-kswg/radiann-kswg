@@ -11,7 +11,7 @@
 
 </div>
 
-## About
+<h2><img src="assets/sections/01-about.svg" width="100%" alt="01 / ABOUT 自己紹介"></h2>
 
 - 数字をキャラクターにした「ナンバーテールズ」、タロット78枚が題材の「運命線探偵78」、干支が題材の「獣爾騎兵」などの一次創作を制作しています。
 - 公式サイトや設定データベースから、画像処理ツール、Unity 作品、自作 OS・自作 CPU まで、企画から公開までを個人で進めています。
@@ -21,7 +21,7 @@
   <img src="https://skillicons.dev/icons?i=ts,py,cs,cpp,js,html,sass,vue,nodejs,sqlite,unity,blender,gcp,cloudflare,githubactions,raspberrypi,linux,vscode&perline=9" alt="TypeScript, Python, C#, C++, JavaScript, HTML, Sass, Vue.js, Node.js, SQLite, Unity, Blender, Google Cloud, Cloudflare, GitHub Actions, Raspberry Pi, Linux, VS Code">
 </p>
 
-## 制作実績
+<h2><img src="assets/sections/02-works.svg" width="100%" alt="02 / WORKS 制作実績"></h2>
 
 > **最近公開したもの** — [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection)（DIP の IC の資料集） ・ 7Vn400SeriesDIPComponent（[7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent)・[7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)・[7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)） ・ [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
 

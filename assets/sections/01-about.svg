@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="t">
+  <title id="t">01 / ABOUT 自己紹介</title>
+  <style>
+    text { font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, "Noto Sans JP", sans-serif; }
+    .mono { font-family: ui-monospace, "Cascadia Code", Consolas, "SFMono-Regular", Menlo, monospace; }
+  </style>
+  <text class="mono" x="4" y="92" font-size="76" font-weight="700" fill="#00677b">01</text>
+  <text class="mono" x="128" y="62" font-size="38" font-weight="700" letter-spacing="5" fill="#142f46">ABOUT</text>
+  <text x="130" y="92" font-size="17" font-weight="600" fill="#506677">自己紹介</text>
+  <text class="mono" x="1196" y="92" text-anchor="end" font-size="12" letter-spacing="3" fill="#506677"><tspan fill="#00677b">01</tspan> / 02</text>
+  <line x1="0" y1="111" x2="1200" y2="111" stroke="#bed2dd" stroke-width="2"/>
+  <line x1="0" y1="111" x2="88" y2="111" stroke="#00677b" stroke-width="5"/>
+</svg>
