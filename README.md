@@ -23,7 +23,7 @@
 
 ## 制作実績
 
-> **最近公開したもの** — 7Vn400SeriesDIPComponent（[7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent)・[7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)・[7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)） ・ [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
+> **最近公開したもの** — [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection)（DIP の IC の資料集） ・ 7Vn400SeriesDIPComponent（[7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent)・[7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)・[7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)） ・ [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
 
 ### Web・データベース
 
@@ -160,6 +160,7 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 | --- | --- |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
+| [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) | SRAM やタイマーなど、DIP パッケージの IC を汎用型番から調べる資料集。型番ページで、メーカー・末尾記号・外形をメーカー資料の該当ページと照合できる（74 系・CMOS 4000 系の実品は上の収集台帳が対象。製品サイト「ラストラステクニカ・インストゥルメント」では関連資料として案内） |
 | n 値論理シリーズ | 応用的な桁論理や 3〜7 値の多値論理・平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（[bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat)（2 値応用） ・ [trit-logic](https://github.com/radiann-kswg/trit-logic)（3 値） ・ [quadit-logic](https://github.com/radiann-kswg/quadit-logic)（4 値） ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)（5 値） ・ [sext-logic](https://github.com/radiann-kswg/sext-logic)（6 値） ・ [sept-logic](https://github.com/radiann-kswg/sept-logic)（7 値） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)（平衡 n 進演算）） |
 
 <details>
