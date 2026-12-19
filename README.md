@@ -149,8 +149,8 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 
 | リポジトリ | 内容 |
 | --- | --- |
-| 7400・4000 シリーズ IC 資料 | 集めたロジック IC を型番ごとに整理して機能・データシート・入手のしやすさを記録する「収集台帳」と、内部のゲートやトランジスタの組み方を図で読む「回路構造」の資料。74 系の台帳と 4000 系の台帳は対応品でつなぎ、型番から台帳と構造資料を行き来できる（収集台帳：[7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection)（7400 系） ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection)（CMOS 4000 系）／回路構造：[7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures)（7400 系） ・ [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure)（CMOS 4000 系）） |
-| 多値論理 DIP IC「7Vn4」 | 3 値（0V・5V・10V）・4 値（0V・3V・9V・12V、変更予定）・5 値（0V・3V・6V・9V・12V）の論理 IC を、7400 シリーズのような DIP 互換の基板部品として設計する構想。3 値を先行し、4 値は別規格として続ける。現在は試作設計の段階で、数値は設計目標。5 値は仕様と基板設計がこれから（[3 値 7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) ・ [4 値 7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent) ・ [5 値 7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)） |
+| 7400・4000 シリーズ IC 資料 | 集めたロジック IC を型番ごとに整理して機能・データシート・入手のしやすさを記録する「収集台帳」と、内部のゲートやトランジスタの組み方を図で読む「回路構造」の資料。74 系の台帳と 4000 系の台帳は対応品でつなぎ、型番から台帳と構造資料を行き来できる（収集台帳：[7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection)（7400 系） ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection)（CMOS 4000 系）／回路構造：[7400SeriesStructure](https://github.com/radiann-kswg/7400SeriesStructure)（7400 系） ・ [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure)（CMOS 4000 系）） |
+| 多値論理 DIP IC「7Vn4」 | 3 値（0V・5V・10V）・4 値（0V・10/3V・20/3V・10V）・5 値（0V・3V・6V・9V・12V）の論理 IC を、7400 シリーズのような DIP 互換の基板部品として設計する構想。3 値を先行し、4 値は別規格として続ける。現在は試作設計の段階で、数値は設計目標。5 値は仕様の要点が定まった段階で、試作範囲はこれから（[3 値 7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) ・ [4 値 7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent) ・ [5 値 7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)） |
 
 これらの製品の一覧と、型番から IC を探せる[IC図鑑](https://lustrous-tech.radiann6631.net/ic/)は、製品サイト「[ラストラステクニカ・インストゥルメント](https://lustrous-tech.radiann6631.net/)」にまとめています。7400 シリーズの資料を VRChat で見て回れる[ワールド](#vrchat)もあります（リンクを知っている人のみ閲覧可）。
 
