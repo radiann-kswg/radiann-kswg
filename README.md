@@ -23,7 +23,7 @@
 
 <h2><img src="assets/sections/02-works.svg" width="100%" alt="02 / WORKS 制作実績"></h2>
 
-> **最近公開したもの** — [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection)（DIP の IC の資料集） ・ 7Vn400SeriesDIPComponent（[7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent)・[7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)・[7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)） ・ [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix) ・ [quint-logic](https://github.com/radiann-kswg/quint-logic) ・ [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) ・ [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor)
+> **最近公開したもの** — K155Series[Structure](https://github.com/radiann-kswg/K155SeriesStructure)/[Collection](https://github.com/radiann-kswg/K155SeriesCollection) ・ [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure) ・ [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection)（DIP の IC の資料集） ・ [7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent)/[7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)/[7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)00SeriesDIPComponent ・ [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)
 
 ### Web・データベース
 
@@ -149,8 +149,20 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 
 | リポジトリ | 内容 |
 | --- | --- |
-| 7400・4000 シリーズ IC 資料 | 集めたロジック IC を型番ごとに整理して機能・データシート・入手のしやすさを記録する「収集台帳」と、内部のゲートやトランジスタの組み方を図で読む「回路構造」の資料。74 系の台帳と 4000 系の台帳は対応品でつなぎ、型番から台帳と構造資料を行き来できる（収集台帳：[7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection)（7400 系） ・ [4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection)（CMOS 4000 系）／回路構造：[7400SeriesStructure](https://github.com/radiann-kswg/7400SeriesStructure)（7400 系） ・ [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure)（CMOS 4000 系）） |
+| 7400 シリーズ IC 資料 | 集めた 7400 系列のロジック IC を型番ごとに整理して機能・データシート・入手のしやすさを記録する「収集台帳」と、内部のゲートやトランジスタの組み方を図で読む「回路構造」の資料。台帳は対応品でつなぎ、型番から台帳と構造資料を行き来できる（収集台帳：[7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection)／回路構造：[7400SeriesStructure](https://github.com/radiann-kswg/7400SeriesStructure)） |
+| 4000 シリーズ IC 資料 | 4000 系列 CMOS ロジックICに関する資料。機能は 7400 系列と同様に整理されており、収集台帳と回路構造の資料で確認できる（収集台帳：[4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection)／回路構造：[4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure)） |
 | 多値論理 DIP IC「7Vn4」 | 3 値（0V・5V・10V）・4 値（0V・10/3V・20/3V・10V）・5 値（0V・3V・6V・9V・12V）の論理 IC を、7400 シリーズのような DIP 互換の基板部品として設計する構想。3 値を先行し、4 値は別規格として続ける。現在は試作設計の段階で、数値は設計目標。5 値は仕様の要点が定まった段階で、試作範囲はこれから（[3 値 7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) ・ [4 値 7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent) ・ [5 値 7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)） |
+
+
+<details>
+<summary>ほか 2 件</summary>
+
+| リポジトリ | 内容 |
+| --- | --- |
+| キリル型番の IC 資料 | К155・КМ155・К555・К131 など、キリル文字の型番を持つソ連・東欧のロジック IC を、原綴り・ラテン表記・74 系の対応番号から調べる収集資料。機能は 7400 系列と同様に整理されており、収集台帳と回路構造の資料で確認できる（端子と定格はメーカー資料との照合前。収集台帳：[K155SeriesCollection](https://github.com/radiann-kswg/K155SeriesCollection) ・ 回路構造：[K155SeriesStructure](https://github.com/radiann-kswg/K155SeriesStructure)） |
+| 論理素子以外の DIP IC 資料 | SRAM やタイマーなど、DIP パッケージの IC を汎用型番から調べる資料集。型番ページで、メーカー・末尾記号・外形をメーカー資料の該当ページと照合でき、機能は 7400 系列と同様に整理されている（製品サイト「ラストラステクニカ・インストゥルメント」では関連資料として案内。収集台帳：[VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) ・ 内部回路： [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure)） |
+
+</details>
 
 これらの製品の一覧と、型番から IC を探せる[IC図鑑](https://lustrous-tech.radiann6631.net/ic/)は、製品サイト「[ラストラステクニカ・インストゥルメント](https://lustrous-tech.radiann6631.net/)」にまとめています。7400 シリーズの資料を VRChat で見て回れる[ワールド](#vrchat)もあります（リンクを知っている人のみ閲覧可）。
 
@@ -158,10 +170,9 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 
 | リポジトリ | 内容 |
 | --- | --- |
+| n 値論理シリーズ | 応用的な桁論理や 3〜7 値の多値論理・平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（[bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat)（2 値応用） ・ [trit-logic](https://github.com/radiann-kswg/trit-logic)（3 値） ・ [quadit-logic](https://github.com/radiann-kswg/quadit-logic)（4 値） ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)（5 値） ・ [sext-logic](https://github.com/radiann-kswg/sext-logic)（6 値） ・ [sept-logic](https://github.com/radiann-kswg/sept-logic)（7 値） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)（平衡 n 進演算）） |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
-| [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) | SRAM やタイマーなど、DIP パッケージの IC を汎用型番から調べる資料集。型番ページで、メーカー・末尾記号・外形をメーカー資料の該当ページと照合できる（74 系・CMOS 4000 系の実品は上の収集台帳が対象。製品サイト「ラストラステクニカ・インストゥルメント」では関連資料として案内） |
-| n 値論理シリーズ | 応用的な桁論理や 3〜7 値の多値論理・平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（[bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat)（2 値応用） ・ [trit-logic](https://github.com/radiann-kswg/trit-logic)（3 値） ・ [quadit-logic](https://github.com/radiann-kswg/quadit-logic)（4 値） ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)（5 値） ・ [sext-logic](https://github.com/radiann-kswg/sext-logic)（6 値） ・ [sept-logic](https://github.com/radiann-kswg/sept-logic)（7 値） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)（平衡 n 進演算）） |
 
 <details>
 <summary>ほか 2 件</summary>
@@ -183,7 +194,7 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 | --- | --- |
 | [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
 | [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
-| [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) | 7400 系・CMOS 4000 系の論理回路と、自作 CPU（7400sCCP8・X5Y2DP など 4 機種）の動作を確かめるシミュレーター。ブラウザで信号が伝わる順番を追い、Digital で命令列を実行して期待値と照合する（実機での電圧・遅延は未検証） |
+| [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) | 7400 系・CMOS 4000 系の論理回路と、自作 CPU（7400sCCP8・X5Y2DP など 4 機種）の動作を確かめるシミュレーター。ブラウザに IC を置いて配線し、信号が伝わる順番や CPU の命令を追う。Digital でも命令列を実行して期待値と照合する（実機での電圧・遅延は未検証） |
 | [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（X5Y2DP の上流） |
 
 ---
