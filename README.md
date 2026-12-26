@@ -23,27 +23,43 @@
 
 <h2><img src="assets/sections/02-works.svg" width="100%" alt="02 / WORKS 制作実績"></h2>
 
+表の下の画像は、各リポジトリと公式サイトの図・画面・写真を縮小したものです。画像を選ぶと、それぞれのページを開きます。
+
 > **最近公開したもの** — K155Series[Structure](https://github.com/radiann-kswg/K155SeriesStructure)/[Collection](https://github.com/radiann-kswg/K155SeriesCollection) ・ [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure) ・ [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection)（DIP の IC の資料集） ・ [7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent)/[7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)/[7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)00SeriesDIPComponent ・ [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)
 
 ### Web・データベース
 
-<img src="assets/headers/01-web-database.webp" width="100%" alt="公式サイト3つの画面（ナンバーテールズ・運命線探偵78・獣爾騎兵）">
+<img src="assets/headers/01-web-database.webp" width="100%" alt="公式サイト3つ（ナンバーテールズ・運命線探偵78・獣爾騎兵）と、チートシート2つ（数字・HTTP ステータスコード）の画面">
 
 | リポジトリ | 内容 |
 | --- | --- |
 | [100BeautiesLab_CreationsDB](https://github.com/radiann-kswg/100BeautiesLab_CreationsDB) | 創作キャラクターの設定を公開するデータベース。Service Worker が JSON から応答を組み立てる擬似 REST API を実装（[公開サイト](https://database.numbertales-radiann.net/)） |
 | [JsonCharacterDB-Framework](https://github.com/radiann-kswg/JsonCharacterDB-Framework) | 上記データベースの仕組みを汎用化した、JSON で創作情報を管理する GitHub Pages 用フレームワーク |
-| [RadianNs_WebSite](https://github.com/radiann-kswg/RadianNs_WebSite) | サークルとサークル主の活動をまとめたホームページ |
-| [NumberTales-HTML_CSS](https://github.com/radiann-kswg/NumberTales-HTML_CSS) ・ [SeventyEight-HTML_CSS](https://github.com/radiann-kswg/SeventyEight-HTML_CSS) ・ [ShauErRider-HTML_CSS](https://github.com/radiann-kswg/ShauErRider-HTML_CSS) | 「ナンバーテールズ」「運命線探偵78」「獣爾騎兵」の公式サイト（Vue.js 3 ＋ SASS ＋ GitHub Pages） |
+| [CheatSheet-of_Numbers](https://github.com/radiann-kswg/CheatSheet-of_Numbers) | 0〜1999 の数字の科学的性質や文化的ないわれのチートシート（[閲覧ページ](https://radiann-kswg.github.io/CheatSheet-of_Numbers/)） |
+| [CheatSheet-of_HttpResponceDataCode](https://github.com/radiann-kswg/CheatSheet-of_HttpResponceDataCode) | HTTP ステータスコードのチートシート（[閲覧ページ](https://radiann-kswg.github.io/CheatSheet-of_HttpResponceDataCode/)） |
+
+<p align="center">
+<a href="https://github.com/radiann-kswg/100BeautiesLab_CreationsDB"><img src="assets/thumbs/100BeautiesLab_CreationsDB.webp" width="24%" alt="100BeautiesLab_CreationsDB の画像" title="100BeautiesLab_CreationsDB"></a>
+<a href="https://github.com/radiann-kswg/JsonCharacterDB-Framework"><img src="assets/thumbs/JsonCharacterDB-Framework.webp" width="24%" alt="JsonCharacterDB-Framework の画像" title="JsonCharacterDB-Framework"></a>
+<a href="https://radiann-kswg.github.io/CheatSheet-of_Numbers/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumbs/CheatSheet-of_Numbers-dark.webp"><img src="assets/thumbs/CheatSheet-of_Numbers.webp" width="24%" alt="CheatSheet-of_Numbers の閲覧画面" title="CheatSheet-of_Numbers（閲覧ページ）"></picture></a>
+<a href="https://radiann-kswg.github.io/CheatSheet-of_HttpResponceDataCode/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumbs/CheatSheet-of_HttpResponceDataCode-dark.webp"><img src="assets/thumbs/CheatSheet-of_HttpResponceDataCode.webp" width="24%" alt="CheatSheet-of_HttpResponceDataCode の閲覧画面" title="CheatSheet-of_HttpResponceDataCode（閲覧ページ）"></picture></a>
+</p>
 
 <details>
-<summary>ほか 3 件</summary>
+<summary>ほか 2 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
 | [100BeautiesLab_CreationsAI](https://github.com/radiann-kswg/100BeautiesLab_CreationsAI) | 一次創作作品を生成 AI・機械学習向けに整形した、非公式・非営利のデータセット |
-| [CheatSheet-of_Numbers](https://github.com/radiann-kswg/CheatSheet-of_Numbers) | 3 桁以内の数字の科学的性質や文化的ないわれのチートシート（[閲覧ページ](https://radiann-kswg.github.io/CheatSheet-of_Numbers/)） |
-| [CheatSheet-of_HttpResponceDataCode](https://github.com/radiann-kswg/CheatSheet-of_HttpResponceDataCode) | HTTP ステータスコードのチートシート（[閲覧ページ](https://radiann-kswg.github.io/CheatSheet-of_HttpResponceDataCode/)） |
+| [RadianNs_WebSite](https://github.com/radiann-kswg/RadianNs_WebSite) | サークルとサークル主の活動をまとめたホームページ |
+| [NumberTales-HTML_CSS](https://github.com/radiann-kswg/NumberTales-HTML_CSS) ・ [SeventyEight-HTML_CSS](https://github.com/radiann-kswg/SeventyEight-HTML_CSS) ・ [ShauErRider-HTML_CSS](https://github.com/radiann-kswg/ShauErRider-HTML_CSS) | 「ナンバーテールズ」「運命線探偵78」「獣爾騎兵」の公式サイト（Vue.js 3 ＋ SASS ＋ GitHub Pages） |
+
+<p align="center">
+<a href="https://github.com/radiann-kswg/RadianNs_WebSite"><img src="assets/thumbs/RadianNs_WebSite.webp" width="24%" alt="RadianNs_WebSite の画像" title="RadianNs_WebSite"></a>
+<a href="https://github.com/radiann-kswg/NumberTales-HTML_CSS"><img src="assets/thumbs/NumberTales-HTML_CSS.webp" width="24%" alt="NumberTales-HTML_CSS の画像" title="NumberTales-HTML_CSS"></a>
+<a href="https://github.com/radiann-kswg/SeventyEight-HTML_CSS"><img src="assets/thumbs/SeventyEight-HTML_CSS.webp" width="24%" alt="SeventyEight-HTML_CSS の画像" title="SeventyEight-HTML_CSS"></a>
+<a href="https://github.com/radiann-kswg/ShauErRider-HTML_CSS"><img src="assets/thumbs/ShauErRider-HTML_CSS.webp" width="24%" alt="ShauErRider-HTML_CSS の画像" title="ShauErRider-HTML_CSS"></a>
+</p>
 
 </details>
 
@@ -59,6 +75,14 @@
 | [AstroScope](https://github.com/radiann-kswg/AstroScope) | 西洋占星術と東洋占星術（九星気学・旧暦）の占術盤を切り替えて、日時を前後させながら確かめられるツール（[unityroom](https://unityroom.com/games/astroscope-the-astrology-engine)） |
 | [RouletteSphereChaser](https://github.com/radiann-kswg/RouletteSphereChaser) | Blender と Unity 6 を MCP で AI に操作させて作った、観賞用のボール抽選機 |
 
+<p align="center">
+<a href="https://github.com/radiann-kswg/Plus-Minus-NumberTales"><img src="assets/thumbs/Plus-Minus-NumberTales.webp" width="32%" alt="±ナンバーテールズのゲーム画面" title="Plus-Minus-NumberTales"></a>
+<a href="https://github.com/radiann-kswg/QuaternionViewer"><img src="assets/thumbs/QuaternionViewer.webp" width="32%" alt="QuaternionViewer の画像" title="QuaternionViewer"></a>
+<a href="https://github.com/radiann-kswg/ActorExplorerTRPG"><img src="assets/thumbs/ActorExplorerTRPG.webp" width="32%" alt="ActorExplorerTRPG の画像" title="ActorExplorerTRPG"></a>
+<a href="https://github.com/radiann-kswg/AstroScope"><img src="assets/thumbs/AstroScope.webp" width="32%" alt="AstroScope の画像" title="AstroScope"></a>
+<a href="https://github.com/radiann-kswg/RouletteSphereChaser"><img src="assets/thumbs/RouletteSphereChaser.webp" width="32%" alt="RouletteSphereChaser の画像" title="RouletteSphereChaser"></a>
+</p>
+
 <details>
 <summary>ほか 8 件</summary>
 
@@ -72,6 +96,15 @@
 | [Sunrise-Sunset-Simulator](https://github.com/radiann-kswg/Sunrise-Sunset-Simulator) | 日時と観測地から太陽の高度・方位を計算し、日の出・日没を再現 |
 | [Meter-Assets-Workspace](https://github.com/radiann-kswg/Meter-Assets-Workspace) | レベルゲージや回転式メーターなど 4 種の uGUI メーター UI アセット |
 | [TENTOBI](https://github.com/radiann-kswg/TENTOBI) | 天動説を唱えた罰がぶっ飛んでいる件について（サークル「グラビティ」にて共同制作, 2020 年～・C++） |
+
+<p align="center">
+<a href="https://github.com/radiann-kswg/100BeautiesLab-CharacterVRMs"><img src="assets/thumbs/100BeautiesLab-CharacterVRMs.webp" width="32%" alt="100BeautiesLab-CharacterVRMs の画像" title="100BeautiesLab-CharacterVRMs"></a>
+<a href="https://github.com/radiann-kswg/NTsWallpaperEngine"><img src="assets/thumbs/NTsWallpaperEngine.webp" width="32%" alt="NTsWallpaperEngine の画像" title="NTsWallpaperEngine"></a>
+<a href="https://github.com/radiann-kswg/LotteryBallKit"><img src="assets/thumbs/LotteryBallKit.webp" width="32%" alt="LotteryBallKit の画像" title="LotteryBallKit"></a>
+<a href="https://github.com/radiann-kswg/NTsLotteryEngine"><img src="assets/thumbs/NTsLotteryEngine.webp" width="32%" alt="NTsLotteryEngine の画像" title="NTsLotteryEngine"></a>
+<a href="https://github.com/radiann-kswg/Sunrise-Sunset-Simulator"><img src="assets/thumbs/Sunrise-Sunset-Simulator.webp" width="32%" alt="Sunrise-Sunset-Simulator の画像" title="Sunrise-Sunset-Simulator"></a>
+<a href="https://github.com/radiann-kswg/Meter-Assets-Workspace"><img src="assets/thumbs/Meter-Assets-Workspace.webp" width="32%" alt="Meter-Assets-Workspace の画像" title="Meter-Assets-Workspace"></a>
+</p>
 
 </details>
 
@@ -91,11 +124,21 @@
 | [MultiValueLogic 多値論理科学館](https://vrchat.com/home/world/wrld_9ec21691-7082-486c-80fb-dd223316a031) | n 値論理を VRChat で学べる 3 階建ての科学館。1 階で値を選び、2 階で強・弱 Kleene など規則を替え、3 階で演算と故障を追う。展示で紹介する公開パッケージ（[trit-logic](https://github.com/radiann-kswg/trit-logic) から [balanced-radix](https://github.com/radiann-kswg/balanced-radix) まで）の配布元も掲示 |
 | [8点のひみつ（レトロコンピュータ博物館）](https://vrchat.com/home/world/wrld_f1077900-77a3-460a-96c8-f52e0c4f39ac) | コンピュータ黎明期の CPU に触れるワールド。大部屋で星を 4 個受けると 8 が灯り、自作 CPU の Libra と NLP-16A が同じ 8 をどう作るかを比べられる。そこから数の書き方を変える部屋と、回路の部品をつなぐ部屋へ進める |
 
+<p align="center">
+<a href="https://vrchat.com/home/world/wrld_73cbc541-fe4e-4240-a223-2687be5748ae"><img src="assets/thumbs/world-7400-showroom.webp" width="32%" alt="7400 シリーズ IC ショールーム のワールド内" title="7400 シリーズ IC ショールーム"></a>
+<a href="https://vrchat.com/home/world/wrld_9ec21691-7082-486c-80fb-dd223316a031"><img src="assets/thumbs/world-logic-museum.webp" width="32%" alt="多値論理科学館 のワールド内" title="多値論理科学館"></a>
+<a href="https://vrchat.com/home/world/wrld_f1077900-77a3-460a-96c8-f52e0c4f39ac"><img src="assets/thumbs/world-eight-dots.webp" width="32%" alt="8点のひみつ のワールド内" title="8点のひみつ"></a>
+</p>
+
 #### アバター・シェーダー
 
 | リポジトリ | 内容 |
 | --- | --- |
 | [VRCShader_ShapeChange](https://github.com/radiann-kswg/VRCShader_ShapeChange) | アバターを立方体・球・円柱など 16 種類の形に変える VRChat 向けシェーダー（VCC / ALCOM 対応） |
+
+<p align="center">
+<a href="https://github.com/radiann-kswg/VRCShader_ShapeChange"><img src="assets/thumbs/VRCShader_ShapeChange.webp" width="32%" alt="VRCShader_ShapeChange の画像" title="VRCShader_ShapeChange"></a>
+</p>
 
 ### AI・Bot・画像生成
 
@@ -107,6 +150,11 @@
 | [Tarot-byFateLineDealer](https://github.com/radiann-kswg/Tarot-byFateLineDealer) | 「運命線探偵78」の錦野舞によるタロット占い。Claude・Copilot・Codex・Misskey Bot の 4 つの入口が、同じ正本を実行時に読む構成（Misskey Bot版は現在開発凍結） |
 | [ImageFrequencyCheckerForHandmaidsVsAI](https://github.com/radiann-kswg/ImageFrequencyCheckerForHandmaidsVsAI) | 画素の周波数分布から、手描きのイラストか AI 生成画像かの判別を試みるツール |
 | [100BeautiesLab_GeneratorsAI](https://github.com/radiann-kswg/100BeautiesLab_GeneratorsAI) | ナンバーテールズのイラストを、Gemini・OpenAI・Canva を組み合わせた 5 段階のパイプラインで生成・検査・改稿。Codex・Claude・Copilot から同じ設定で開ける（開発者のデバッグ・個人目的で MCP サーバとしても活用） |
+
+<p align="center">
+<a href="https://github.com/radiann-kswg/APHRNTs_100"><img src="assets/thumbs/APHRNTs_100.webp" width="49%" alt="APHRNTs_100 の画像" title="APHRNTs_100"></a>
+<a href="https://github.com/radiann-kswg/100BeautiesLab_GeneratorsAI"><img src="assets/thumbs/100BeautiesLab_GeneratorsAI.webp" width="49%" alt="100BeautiesLab_GeneratorsAI の画像" title="100BeautiesLab_GeneratorsAI"></a>
+</p>
 
 <details>
 <summary>ほか 3 件</summary>
@@ -129,6 +177,11 @@
 | [PenchantManufacture_ImagePipeline](https://github.com/radiann-kswg/PenchantManufacture_ImagePipeline) | 同フォントのグリフで、分数・根号・行列などの複数行の数式を 1 枚の画像に組版 |
 | QuickPNG シリーズ | Web 用の縮小・圧縮や PSD のスマートオブジェクト書き出しなど、用途別に分けた画像の一括処理（[Tinize4Web](https://github.com/radiann-kswg/QuickPNG-Tinize4Web) ・ [To256Permill](https://github.com/radiann-kswg/QuickPNG-To256Permill) ・ [SmartObjectExport](https://github.com/radiann-kswg/QuickPNG-SmartObjectExport) ・ [ComplessingFixerBy325Percent](https://github.com/radiann-kswg/QuickPNG-ComplessingFixerBy325Percent)） |
 
+<p align="center">
+<a href="https://github.com/radiann-kswg/PenchantManufacture_ImageAssets"><img src="assets/thumbs/PenchantManufacture_ImageAssets.webp" width="49%" alt="PenchantManufacture_ImageAssets の画像" title="PenchantManufacture_ImageAssets"></a>
+<a href="https://github.com/radiann-kswg/PenchantManufacture_ImagePipeline"><img src="assets/thumbs/PenchantManufacture_ImagePipeline.webp" width="49%" alt="PenchantManufacture_ImagePipeline の画像" title="PenchantManufacture_ImagePipeline"></a>
+</p>
+
 <details>
 <summary>ほか 2 件</summary>
 
@@ -136,6 +189,11 @@
 | --- | --- |
 | [Secvier_ImageAssets](https://github.com/radiann-kswg/Secvier_ImageAssets) | 自作の英数字フォント「Secvier」の図柄絵文字アセット集 |
 | [PenchantManufacture_ImageAssets-CJK](https://github.com/radiann-kswg/PenchantManufacture_ImageAssets-CJK) | PenchantManufacture と周辺アセット集の CJK 文字対応版 |
+
+<p align="center">
+<a href="https://github.com/radiann-kswg/Secvier_ImageAssets"><img src="assets/thumbs/Secvier_ImageAssets.webp" width="49%" alt="Secvier_ImageAssets の画像" title="Secvier_ImageAssets"></a>
+<a href="https://github.com/radiann-kswg/PenchantManufacture_ImageAssets-CJK"><img src="assets/thumbs/PenchantManufacture_ImageAssets-CJK.webp" width="49%" alt="PenchantManufacture_ImageAssets-CJK の画像" title="PenchantManufacture_ImageAssets-CJK"></a>
+</p>
 
 </details>
 
@@ -153,6 +211,16 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 | 4000 シリーズ IC 資料 | 4000 系列 CMOS ロジックICに関する資料。機能は 7400 系列と同様に整理されており、収集台帳と回路構造の資料で確認できる（収集台帳：[4000SeriesCollection](https://github.com/radiann-kswg/4000SeriesCollection)／回路構造：[4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure)） |
 | 多値論理 DIP IC「7Vn4」 | 3 値（0V・5V・10V）・4 値（0V・10/3V・20/3V・10V）・5 値（0V・3V・6V・9V・12V）の論理 IC を、7400 シリーズのような DIP 互換の基板部品として設計する構想。3 値を先行し、4 値は別規格として続ける。現在は試作設計の段階で、数値は設計目標。5 値は仕様の要点が定まった段階で、試作範囲はこれから（[3 値 7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) ・ [4 値 7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent) ・ [5 値 7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)） |
 
+<p align="center">
+<a href="https://github.com/radiann-kswg/7400SeriesCollection"><img src="assets/thumbs/7400SeriesCollection.webp" width="24%" alt="7400SeriesCollection の画像" title="7400SeriesCollection"></a>
+<a href="https://github.com/radiann-kswg/7400SeriesStructure"><img src="assets/thumbs/7400SeriesStructure.webp" width="24%" alt="7400SeriesStructure の画像" title="7400SeriesStructure"></a>
+<a href="https://github.com/radiann-kswg/4000SeriesCollection"><img src="assets/thumbs/4000SeriesCollection.webp" width="24%" alt="4000SeriesCollection の画像" title="4000SeriesCollection"></a>
+<a href="https://github.com/radiann-kswg/4000SeriesStructure"><img src="assets/thumbs/4000SeriesStructure.webp" width="24%" alt="4000SeriesStructure の画像" title="4000SeriesStructure"></a>
+<a href="https://github.com/radiann-kswg/7V3400SeriesDIPComponent"><img src="assets/thumbs/7V3400SeriesDIPComponent.webp" width="24%" alt="7V3400SeriesDIPComponent の画像" title="7V3400SeriesDIPComponent"></a>
+<a href="https://github.com/radiann-kswg/7V4400SeriesDIPComponent"><img src="assets/thumbs/7V4400SeriesDIPComponent.webp" width="24%" alt="7V4400SeriesDIPComponent の画像" title="7V4400SeriesDIPComponent"></a>
+<a href="https://github.com/radiann-kswg/7V5400SeriesDIPComponent"><img src="assets/thumbs/7V5400SeriesDIPComponent.webp" width="24%" alt="7V5400SeriesDIPComponent の画像" title="7V5400SeriesDIPComponent"></a>
+</p>
+
 
 <details>
 <summary>ほか 2 件</summary>
@@ -161,6 +229,13 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 | --- | --- |
 | キリル型番の IC 資料 | К155・КМ155・К555・К131 など、キリル文字の型番を持つソ連・東欧のロジック IC を、原綴り・ラテン表記・74 系の対応番号から調べる収集資料。機能は 7400 系列と同様に整理されており、収集台帳と回路構造の資料で確認できる（端子と定格はメーカー資料との照合前。収集台帳：[K155SeriesCollection](https://github.com/radiann-kswg/K155SeriesCollection) ・ 回路構造：[K155SeriesStructure](https://github.com/radiann-kswg/K155SeriesStructure)） |
 | 論理素子以外の DIP IC 資料 | SRAM やタイマーなど、DIP パッケージの IC を汎用型番から調べる資料集。型番ページで、メーカー・末尾記号・外形をメーカー資料の該当ページと照合でき、機能は 7400 系列と同様に整理されている（製品サイト「ラストラステクニカ・インストゥルメント」では関連資料として案内。収集台帳：[VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) ・ 内部回路： [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure)） |
+
+<p align="center">
+<a href="https://github.com/radiann-kswg/K155SeriesCollection"><img src="assets/thumbs/K155SeriesCollection.webp" width="24%" alt="K155SeriesCollection の画像" title="K155SeriesCollection"></a>
+<a href="https://github.com/radiann-kswg/K155SeriesStructure"><img src="assets/thumbs/K155SeriesStructure.webp" width="24%" alt="K155SeriesStructure の画像" title="K155SeriesStructure"></a>
+<a href="https://github.com/radiann-kswg/VariousDIPSeriesCollection"><img src="assets/thumbs/VariousDIPSeriesCollection.webp" width="24%" alt="VariousDIPSeriesCollection の画像" title="VariousDIPSeriesCollection"></a>
+<a href="https://github.com/radiann-kswg/VariousDIPSeriesStructure"><img src="assets/thumbs/VariousDIPSeriesStructure.webp" width="24%" alt="VariousDIPSeriesStructure の画像" title="VariousDIPSeriesStructure"></a>
+</p>
 
 </details>
 
@@ -173,6 +248,18 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 | n 値論理シリーズ | 応用的な桁論理や 3〜7 値の多値論理・平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（[bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat)（2 値応用） ・ [trit-logic](https://github.com/radiann-kswg/trit-logic)（3 値） ・ [quadit-logic](https://github.com/radiann-kswg/quadit-logic)（4 値） ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)（5 値） ・ [sext-logic](https://github.com/radiann-kswg/sext-logic)（6 値） ・ [sept-logic](https://github.com/radiann-kswg/sept-logic)（7 値） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)（平衡 n 進演算）） |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
+
+<p align="center">
+<a href="https://github.com/radiann-kswg/bit-logic-cheatsheat"><img src="assets/thumbs/bit-logic-cheatsheat.webp" width="32%" alt="bit-logic-cheatsheat の画像" title="bit-logic-cheatsheat"></a>
+<a href="https://github.com/radiann-kswg/trit-logic"><img src="assets/thumbs/trit-logic.webp" width="32%" alt="trit-logic の画像" title="trit-logic"></a>
+<a href="https://github.com/radiann-kswg/quadit-logic"><img src="assets/thumbs/quadit-logic.webp" width="32%" alt="quadit-logic の画像" title="quadit-logic"></a>
+<a href="https://github.com/radiann-kswg/quint-logic"><img src="assets/thumbs/quint-logic.webp" width="32%" alt="quint-logic の画像" title="quint-logic"></a>
+<a href="https://github.com/radiann-kswg/sext-logic"><img src="assets/thumbs/sext-logic.webp" width="32%" alt="sext-logic の画像" title="sext-logic"></a>
+<a href="https://github.com/radiann-kswg/sept-logic"><img src="assets/thumbs/sept-logic.webp" width="32%" alt="sept-logic の画像" title="sept-logic"></a>
+<a href="https://github.com/radiann-kswg/balanced-radix"><img src="assets/thumbs/balanced-radix.webp" width="32%" alt="balanced-radix の画像" title="balanced-radix"></a>
+<a href="https://github.com/radiann-kswg/RasPiOS_UnityConsole"><img src="assets/thumbs/RasPiOS_UnityConsole.webp" width="32%" alt="RasPiOS_UnityConsole の画像" title="RasPiOS_UnityConsole"></a>
+<a href="https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers"><img src="assets/thumbs/Ulanzi_TC002_for-JPEngineers.webp" width="32%" alt="Ulanzi_TC002_for-JPEngineers の画像" title="Ulanzi_TC002_for-JPEngineers"></a>
+</p>
 
 <details>
 <summary>ほか 2 件</summary>
@@ -196,6 +283,13 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 | [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
 | [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) | 7400 系・CMOS 4000 系の論理回路と、自作 CPU（7400sCCP8・X5Y2DP など 4 機種）の動作を確かめるシミュレーター。ブラウザに IC を置いて配線し、信号が伝わる順番や CPU の命令を追う。Digital でも命令列を実行して期待値と照合する（実機での電圧・遅延は未検証） |
 | [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（X5Y2DP の上流） |
+
+<p align="center">
+<a href="https://github.com/radiann-kswg/7400SeriesProcessor"><img src="assets/thumbs/7400SeriesProcessor.webp" width="24%" alt="7400SeriesProcessor の画像" title="7400SeriesProcessor"></a>
+<a href="https://github.com/radiann-kswg/7400SeriesDecimalistProcessor"><img src="assets/thumbs/7400SeriesDecimalistProcessor.webp" width="24%" alt="7400SeriesDecimalistProcessor の画像" title="7400SeriesDecimalistProcessor"></a>
+<a href="https://github.com/radiann-kswg/7400SeriesEmulator"><img src="assets/thumbs/7400SeriesEmulator.webp" width="24%" alt="7400SeriesEmulator の画像" title="7400SeriesEmulator"></a>
+<a href="https://github.com/radiann-kswg/BiQuinaryDecimalistStructure"><img src="assets/thumbs/BiQuinaryDecimalistStructure.webp" width="24%" alt="BiQuinaryDecimalistStructure の画像" title="BiQuinaryDecimalistStructure"></a>
+</p>
 
 ---
 
