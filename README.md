@@ -25,7 +25,7 @@
 
 表の下の画像は、各リポジトリと公式サイトの図・画面・写真を縮小したものです。画像を選ぶと、それぞれのページを開きます。
 
-> **最近公開したもの** — [NixieDriver7xIN12](https://github.com/radiann-kswg/NixieDriver7xIN12)（ニキシー管の駆動基板） ・ K155Series[Structure](https://github.com/radiann-kswg/K155SeriesStructure)/[Collection](https://github.com/radiann-kswg/K155SeriesCollection) ・ [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure) ・ [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection)（DIP の IC の資料集） ・ [7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent)/[7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)/[7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)00SeriesDIPComponent ・ [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)
+> **最近公開したもの** — [NixieDriver7xIN12](https://github.com/radiann-kswg/NixieDriver7xIN12)（ニキシー管の駆動基板） ・ K155Series[Structure](https://github.com/radiann-kswg/K155SeriesStructure)/[Collection](https://github.com/radiann-kswg/K155SeriesCollection) ・ [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure) ・ [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection)（DIP の IC の資料集） ・ [7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent)/[7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)/[7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)00SeriesDIPComponent ・ [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheet](https://github.com/radiann-kswg/bit-logic-cheatsheet) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)
 
 ### Web・データベース
 
@@ -245,13 +245,13 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 
 | リポジトリ | 内容 |
 | --- | --- |
-| n 値論理シリーズ | 応用的な桁論理や 3〜7 値の多値論理・平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（[bit-logic-cheatsheat](https://github.com/radiann-kswg/bit-logic-cheatsheat)（2 値応用） ・ [trit-logic](https://github.com/radiann-kswg/trit-logic)（3 値） ・ [quadit-logic](https://github.com/radiann-kswg/quadit-logic)（4 値） ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)（5 値） ・ [sext-logic](https://github.com/radiann-kswg/sext-logic)（6 値） ・ [sept-logic](https://github.com/radiann-kswg/sept-logic)（7 値） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)（平衡 n 進演算）） |
+| n 値論理シリーズ | 応用的な桁論理や 3〜7 値の多値論理・平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（[bit-logic-cheatsheet](https://github.com/radiann-kswg/bit-logic-cheatsheet)（2 値応用） ・ [trit-logic](https://github.com/radiann-kswg/trit-logic)（3 値） ・ [quadit-logic](https://github.com/radiann-kswg/quadit-logic)（4 値） ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)（5 値） ・ [sext-logic](https://github.com/radiann-kswg/sext-logic)（6 値） ・ [sept-logic](https://github.com/radiann-kswg/sept-logic)（7 値） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)（平衡 n 進演算）） |
 | [NixieDriver7xIN12](https://github.com/radiann-kswg/NixieDriver7xIN12) | ニキシー管 IN-12B を 7 本並べて時分割表示するモジュール「ND712」の、駆動基板と電源基板の KiCad 設計データ。ESP32 用のスケッチも収録（高電圧を扱う回路。Mk.00 は記録用、Mk.01 は実機検証前） |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
 
 <p align="center">
-<a href="https://github.com/radiann-kswg/bit-logic-cheatsheat"><img src="assets/thumbs/bit-logic-cheatsheat.webp" width="32%" alt="bit-logic-cheatsheat の画像" title="bit-logic-cheatsheat"></a>
+<a href="https://github.com/radiann-kswg/bit-logic-cheatsheet"><img src="assets/thumbs/bit-logic-cheatsheet.webp" width="32%" alt="bit-logic-cheatsheet の画像" title="bit-logic-cheatsheet"></a>
 <a href="https://github.com/radiann-kswg/trit-logic"><img src="assets/thumbs/trit-logic.webp" width="32%" alt="trit-logic の画像" title="trit-logic"></a>
 <a href="https://github.com/radiann-kswg/quadit-logic"><img src="assets/thumbs/quadit-logic.webp" width="32%" alt="quadit-logic の画像" title="quadit-logic"></a>
 <a href="https://github.com/radiann-kswg/quint-logic"><img src="assets/thumbs/quint-logic.webp" width="32%" alt="quint-logic の画像" title="quint-logic"></a>
