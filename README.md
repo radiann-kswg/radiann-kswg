@@ -25,7 +25,7 @@
 
 表の下の画像は、各リポジトリと公式サイトの図・画面・写真を縮小したものです。画像を選ぶと、それぞれのページを開きます。
 
-> **最近公開したもの** — [NixieDriver7xIN12](https://github.com/radiann-kswg/NixieDriver7xIN12)（ニキシー管の駆動基板） ・ K155Series[Structure](https://github.com/radiann-kswg/K155SeriesStructure)/[Collection](https://github.com/radiann-kswg/K155SeriesCollection) ・ [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure) ・ [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection)（DIP の IC の資料集） ・ [7V34](https://github.com/radiann-kswg/7V3400SeriesDIPComponent)/[7V44](https://github.com/radiann-kswg/7V4400SeriesDIPComponent)/[7V54](https://github.com/radiann-kswg/7V5400SeriesDIPComponent)00SeriesDIPComponent ・ [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) ・ [bit-logic-cheatsheet](https://github.com/radiann-kswg/bit-logic-cheatsheet) ・ 4000Series[Structure](https://github.com/radiann-kswg/4000SeriesStructure)/[Collection](https://github.com/radiann-kswg/4000SeriesCollection) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)
+> **最近公開したもの** — NumHwCP8x2（[本体](https://github.com/radiann-kswg/NumberHardwareCalculateProcessor)・[演算ブロック](https://github.com/radiann-kswg/NumberHardwareCalculateStructure)・[表示器](https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL)） ・ TeslaMHSeries[Structure](https://github.com/radiann-kswg/TeslaMHSeriesStructure)/[Collection](https://github.com/radiann-kswg/TeslaMHSeriesCollection) ・ [NixieDriver7xIN12](https://github.com/radiann-kswg/NixieDriver7xIN12)（ニキシー管の駆動基板） ・ K155Series[Structure](https://github.com/radiann-kswg/K155SeriesStructure)/[Collection](https://github.com/radiann-kswg/K155SeriesCollection) ・ [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ）
 
 ### Web・データベース
 
@@ -223,11 +223,12 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 
 
 <details>
-<summary>ほか 2 件</summary>
+<summary>ほか 3 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
 | キリル型番の IC 資料 | К155・КМ155・К555・К131 など、キリル文字の型番を持つソ連・東欧のロジック IC を、原綴り・ラテン表記・74 系の対応番号から調べる収集資料。機能は 7400 系列と同様に整理されており、収集台帳と回路構造の資料で確認できる（端子と定格はメーカー資料との照合前。収集台帳：[K155SeriesCollection](https://github.com/radiann-kswg/K155SeriesCollection) ・ 回路構造：[K155SeriesStructure](https://github.com/radiann-kswg/K155SeriesStructure)） |
+| TESLA 製 MH シリーズ IC 資料 | チェコスロバキアの TESLA 製 MH シリーズを、刻印の型番とロジック番号の両方から引く資料集と、出力段の回路・ゲートの端子配置を読む資料。計画品や調査候補も含む（製品サイトでは関連資料として案内。収集台帳：[TeslaMHSeriesCollection](https://github.com/radiann-kswg/TeslaMHSeriesCollection) ・ 内部回路：[TeslaMHSeriesStructure](https://github.com/radiann-kswg/TeslaMHSeriesStructure)） |
 | 論理素子以外の DIP IC 資料 | SRAM やタイマーなど、DIP パッケージの IC を汎用型番から調べる資料集。型番ページで、メーカー・末尾記号・外形をメーカー資料の該当ページと照合でき、機能は 7400 系列と同様に整理されている（製品サイト「ラストラステクニカ・インストゥルメント」では関連資料として案内。収集台帳：[VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) ・ 内部回路： [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure)） |
 
 <p align="center">
@@ -235,6 +236,8 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 <a href="https://github.com/radiann-kswg/K155SeriesStructure"><img src="assets/thumbs/K155SeriesStructure.webp" width="24%" alt="K155SeriesStructure の画像" title="K155SeriesStructure"></a>
 <a href="https://github.com/radiann-kswg/VariousDIPSeriesCollection"><img src="assets/thumbs/VariousDIPSeriesCollection.webp" width="24%" alt="VariousDIPSeriesCollection の画像" title="VariousDIPSeriesCollection"></a>
 <a href="https://github.com/radiann-kswg/VariousDIPSeriesStructure"><img src="assets/thumbs/VariousDIPSeriesStructure.webp" width="24%" alt="VariousDIPSeriesStructure の画像" title="VariousDIPSeriesStructure"></a>
+<a href="https://github.com/radiann-kswg/TeslaMHSeriesCollection"><img src="assets/thumbs/TeslaMHSeriesCollection.webp" width="24%" alt="TeslaMHSeriesCollection の画像" title="TeslaMHSeriesCollection"></a>
+<a href="https://github.com/radiann-kswg/TeslaMHSeriesStructure"><img src="assets/thumbs/TeslaMHSeriesStructure.webp" width="24%" alt="TeslaMHSeriesStructure の画像" title="TeslaMHSeriesStructure"></a>
 </p>
 
 </details>
@@ -245,7 +248,7 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 
 | リポジトリ | 内容 |
 | --- | --- |
-| n 値論理シリーズ | 応用的な桁論理や 3〜7 値の多値論理・平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（[bit-logic-cheatsheet](https://github.com/radiann-kswg/bit-logic-cheatsheet)（2 値応用） ・ [trit-logic](https://github.com/radiann-kswg/trit-logic)（3 値） ・ [quadit-logic](https://github.com/radiann-kswg/quadit-logic)（4 値） ・ [quint-logic](https://github.com/radiann-kswg/quint-logic)（5 値） ・ [sext-logic](https://github.com/radiann-kswg/sext-logic)（6 値） ・ [sept-logic](https://github.com/radiann-kswg/sept-logic)（7 値） ・ [balanced-radix](https://github.com/radiann-kswg/balanced-radix)（平衡 n 進演算）） |
+| n 値論理シリーズ | 応用的な桁論理や 3〜7 値の多値論理・平衡 n 進数の演算を、値の数ごとに分けた依存なしの拡張パッケージ群。JavaScript と Unity C# に対応（2 値応用：[bit-logic-cheatsheet](https://github.com/radiann-kswg/bit-logic-cheatsheet) ・ 3 値：[trit-logic](https://github.com/radiann-kswg/trit-logic) ・ 4 値：[quadit-logic](https://github.com/radiann-kswg/quadit-logic) ・ 5 値：[quint-logic](https://github.com/radiann-kswg/quint-logic) ・ 6 値：[sext-logic](https://github.com/radiann-kswg/sext-logic) ・ 7 値：[sept-logic](https://github.com/radiann-kswg/sept-logic) ・ 平衡 n 進演算：[balanced-radix](https://github.com/radiann-kswg/balanced-radix)） |
 | [NixieDriver7xIN12](https://github.com/radiann-kswg/NixieDriver7xIN12) | ニキシー管 IN-12B を 7 本並べて時分割表示するモジュール「ND712」の、駆動基板と電源基板の KiCad 設計データ。ESP32 用のスケッチも収録（高電圧を扱う回路。Mk.00 は記録用、Mk.01 は実機検証前） |
 | [RasPiOS_UnityConsole](https://github.com/radiann-kswg/RasPiOS_UnityConsole) | Raspberry Pi 4/5 を Unity 製ゲームのゲーム機にする独自 OS イメージ。USB メモリから自動インストールし、レトロゲーム機風のランチャーで起動 |
 | [Ulanzi_TC002_for-JPEngineers](https://github.com/radiann-kswg/Ulanzi_TC002_for-JPEngineers) | スマートクロック Ulanzi TC002 向けの、開発者用の日本語表示 OS と Windows 設定アプリ（非公式） |
@@ -286,16 +289,22 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor) | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成 |
-| [7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表す 2×5 符号をデータに使う、自作十進 CPU「X5Y2DP」の設計案 |
 | [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) | 7400 系・CMOS 4000 系の論理回路と、自作 CPU（7400sCCP8・X5Y2DP など 4 機種）の動作を確かめるシミュレーター。ブラウザに IC を置いて配線し、信号が伝わる順番や CPU の命令を追う。Digital でも命令列を実行して期待値と照合する（実機での電圧・遅延は未検証） |
-| [BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure) | 十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う回路設計草案（X5Y2DP の上流） |
+| 自作CPU「7400sCCP8 / 7400sCCP16」 | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」と 16 ビット CPU「7400sCCP16」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成（本体：[7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor)） |
+| 自作CPU「X5Y2DP」 | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表し、十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う自作十進 CPU「X5Y2DP」の設計案（本体：[7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) ・ 十進回路構造：[BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure)） |
+| 自作ハードウェアブループリント型計算機「NumHwCP8x2」 | ブロックの位置と向きが計算式になる、ハードウェアブループリント型の計算機の設計。現在は論理モデルの段階で、実機は未検証（本体：[NumberHardwareCalculateProcessor](https://github.com/radiann-kswg/NumberHardwareCalculateProcessor) ・ 演算ブロック回路構造：[NumberHardwareCalculateStructure](https://github.com/radiann-kswg/NumberHardwareCalculateStructure) ・ GFX/LVGL 表示器：[NumberDisplay8x2_for-GFX-and-LVGL](https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL)） |
 
 <p align="center">
+<a href="https://github.com/radiann-kswg/7400SeriesEmulator"><img src="assets/thumbs/7400SeriesEmulator.webp" width="24%" alt="7400SeriesEmulator の画像" title="7400SeriesEmulator"></a>
 <a href="https://github.com/radiann-kswg/7400SeriesProcessor"><img src="assets/thumbs/7400SeriesProcessor.webp" width="24%" alt="7400SeriesProcessor の画像" title="7400SeriesProcessor"></a>
 <a href="https://github.com/radiann-kswg/7400SeriesDecimalistProcessor"><img src="assets/thumbs/7400SeriesDecimalistProcessor.webp" width="24%" alt="7400SeriesDecimalistProcessor の画像" title="7400SeriesDecimalistProcessor"></a>
-<a href="https://github.com/radiann-kswg/7400SeriesEmulator"><img src="assets/thumbs/7400SeriesEmulator.webp" width="24%" alt="7400SeriesEmulator の画像" title="7400SeriesEmulator"></a>
 <a href="https://github.com/radiann-kswg/BiQuinaryDecimalistStructure"><img src="assets/thumbs/BiQuinaryDecimalistStructure.webp" width="24%" alt="BiQuinaryDecimalistStructure の画像" title="BiQuinaryDecimalistStructure"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/radiann-kswg/NumberHardwareCalculateProcessor"><img src="assets/thumbs/NumberHardwareCalculateProcessor.webp" width="32%" alt="NumberHardwareCalculateProcessor の画像" title="NumberHardwareCalculateProcessor"></a>
+<a href="https://github.com/radiann-kswg/NumberHardwareCalculateStructure"><img src="assets/thumbs/NumberHardwareCalculateStructure.webp" width="32%" alt="NumberHardwareCalculateStructure の画像" title="NumberHardwareCalculateStructure"></a>
+<a href="https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL"><img src="assets/thumbs/NumberDisplay8x2_for-GFX-and-LVGL.webp" width="32%" alt="NumberDisplay8x2_for-GFX-and-LVGL の画像" title="NumberDisplay8x2_for-GFX-and-LVGL"></a>
 </p>
 
 ---
