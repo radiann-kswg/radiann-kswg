@@ -52,13 +52,13 @@
 | --- | --- |
 | [100BeautiesLab_CreationsAI](https://github.com/radiann-kswg/100BeautiesLab_CreationsAI) | 一次創作作品を生成 AI・機械学習向けに整形した、非公式・非営利のデータセット |
 | [RadianNs_WebSite](https://github.com/radiann-kswg/RadianNs_WebSite) | サークルとサークル主の活動をまとめたホームページ |
-| [NumberTales-HTML_CSS](https://github.com/radiann-kswg/NumberTales-HTML_CSS) ・ [SeventyEight-HTML_CSS](https://github.com/radiann-kswg/SeventyEight-HTML_CSS) ・ [ShauErRider-HTML_CSS](https://github.com/radiann-kswg/ShauErRider-HTML_CSS) | 「ナンバーテールズ」「運命線探偵78」「獣爾騎兵」の公式サイト（Vue.js 3 ＋ SASS ＋ GitHub Pages） |
+| [ナンバーテールズ](https://www.numbertales-radiann.com/) ・ [運命線探偵78](https://fateline-investigator78.com/) ・ [獣爾騎兵](https://www.shauer-riders.com/) | 「ナンバーテールズ」「運命線探偵78」「獣爾騎兵」の公式サイト（Vue.js 3 ＋ SASS ＋ GitHub Pages） |
 
 <p align="center">
 <a href="https://github.com/radiann-kswg/RadianNs_WebSite"><img src="assets/thumbs/RadianNs_WebSite.webp" width="24%" alt="RadianNs_WebSite の画像" title="RadianNs_WebSite"></a>
-<a href="https://github.com/radiann-kswg/NumberTales-HTML_CSS"><img src="assets/thumbs/NumberTales-HTML_CSS.webp" width="24%" alt="NumberTales-HTML_CSS の画像" title="NumberTales-HTML_CSS"></a>
-<a href="https://github.com/radiann-kswg/SeventyEight-HTML_CSS"><img src="assets/thumbs/SeventyEight-HTML_CSS.webp" width="24%" alt="SeventyEight-HTML_CSS の画像" title="SeventyEight-HTML_CSS"></a>
-<a href="https://github.com/radiann-kswg/ShauErRider-HTML_CSS"><img src="assets/thumbs/ShauErRider-HTML_CSS.webp" width="24%" alt="ShauErRider-HTML_CSS の画像" title="ShauErRider-HTML_CSS"></a>
+<a href="https://www.numbertales-radiann.com/"><img src="assets/thumbs/NumberTales-HTML_CSS.webp" width="24%" alt="ナンバーテールズ公式サイトの画像" title="ナンバーテールズ"></a>
+<a href="https://fateline-investigator78.com/"><img src="assets/thumbs/SeventyEight-HTML_CSS.webp" width="24%" alt="運命線探偵78公式サイトの画像" title="運命線探偵78"></a>
+<a href="https://www.shauer-riders.com/"><img src="assets/thumbs/ShauErRider-HTML_CSS.webp" width="24%" alt="獣爾騎兵公式サイトの画像" title="獣爾騎兵"></a>
 </p>
 
 </details>
