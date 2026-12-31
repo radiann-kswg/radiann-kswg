@@ -56,9 +56,9 @@
 
 <p align="center">
 <a href="https://github.com/radiann-kswg/RadianNs_WebSite"><img src="assets/thumbs/RadianNs_WebSite.webp" width="24%" alt="RadianNs_WebSite の画像" title="RadianNs_WebSite"></a>
-<a href="https://www.numbertales-radiann.com/"><img src="assets/thumbs/NumberTales-HTML_CSS.webp" width="24%" alt="ナンバーテールズ公式サイトの画像" title="ナンバーテールズ"></a>
-<a href="https://fateline-investigator78.com/"><img src="assets/thumbs/SeventyEight-HTML_CSS.webp" width="24%" alt="運命線探偵78公式サイトの画像" title="運命線探偵78"></a>
-<a href="https://www.shauer-riders.com/"><img src="assets/thumbs/ShauErRider-HTML_CSS.webp" width="24%" alt="獣爾騎兵公式サイトの画像" title="獣爾騎兵"></a>
+<a href="https://www.numbertales-radiann.com/"><img src="assets/thumbs/site-numbertales.webp" width="24%" alt="ナンバーテールズ公式サイトの画像" title="ナンバーテールズ"></a>
+<a href="https://fateline-investigator78.com/"><img src="assets/thumbs/site-fateline-investigator78.webp" width="24%" alt="運命線探偵78公式サイトの画像" title="運命線探偵78"></a>
+<a href="https://www.shauer-riders.com/"><img src="assets/thumbs/site-shauer-riders.webp" width="24%" alt="獣爾騎兵公式サイトの画像" title="獣爾騎兵"></a>
 </p>
 
 </details>
