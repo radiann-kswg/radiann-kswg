@@ -25,7 +25,7 @@
 
 表の下の画像は、各リポジトリと公式サイトの図・画面・写真を縮小したものです。画像を選ぶと、それぞれのページを開きます。
 
-> **最近公開したもの** — NumHwCP8x2（[本体](https://github.com/radiann-kswg/NumberHardwareCalculateProcessor)・[演算ブロック](https://github.com/radiann-kswg/NumberHardwareCalculateStructure)・[表示器](https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL)） ・ TeslaMHSeries[Structure](https://github.com/radiann-kswg/TeslaMHSeriesStructure)/[Collection](https://github.com/radiann-kswg/TeslaMHSeriesCollection) ・ [NixieDriver7xIN12](https://github.com/radiann-kswg/NixieDriver7xIN12)（ニキシー管の駆動基板） ・ K155Series[Structure](https://github.com/radiann-kswg/K155SeriesStructure)/[Collection](https://github.com/radiann-kswg/K155SeriesCollection) ・ [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ）
+> **最近公開したもの** — [LustrousSignal](https://github.com/radiann-kswg/LustrousSignalProcessor)（7400sCCP16 から独立した自作 CPU の構想） ・ 記憶器の DIP IC 資料（[Collection](https://github.com/radiann-kswg/MemoryDIPSeriesCollection)/[Structure](https://github.com/radiann-kswg/MemoryDIPSeriesStructure)） ・ アナログ信号用 DIP IC 資料（[Collection](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesCollection)/[Structure](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesStructure)） ・ K1802Series[Structure](https://github.com/radiann-kswg/K1802SeriesStructure)/[Collection](https://github.com/radiann-kswg/K1802SeriesCollection) ・ NumHwCP8x2（[本体](https://github.com/radiann-kswg/NumberHardwareCalculateProcessor)・[演算ブロック](https://github.com/radiann-kswg/NumberHardwareCalculateStructure)・[表示器](https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL)） ・ TeslaMHSeries[Structure](https://github.com/radiann-kswg/TeslaMHSeriesStructure)/[Collection](https://github.com/radiann-kswg/TeslaMHSeriesCollection) ・ [NixieDriver7xIN12](https://github.com/radiann-kswg/NixieDriver7xIN12)（ニキシー管の駆動基板） ・ K155Series[Structure](https://github.com/radiann-kswg/K155SeriesStructure)/[Collection](https://github.com/radiann-kswg/K155SeriesCollection) ・ [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure) ・ [VRChat ワールド 3 件](#vrchat)（リンクを知っている人のみ）
 
 ### Web・データベース
 
@@ -52,13 +52,14 @@
 | --- | --- |
 | [100BeautiesLab_CreationsAI](https://github.com/radiann-kswg/100BeautiesLab_CreationsAI) | 一次創作作品を生成 AI・機械学習向けに整形した、非公式・非営利のデータセット |
 | [RadianNs_WebSite](https://github.com/radiann-kswg/RadianNs_WebSite) | サークルとサークル主の活動をまとめたホームページ |
-| [ナンバーテールズ](https://www.numbertales-radiann.com/) ・ [運命線探偵78](https://fateline-investigator78.com/) ・ [獣爾騎兵](https://www.shauer-riders.com/) | 「ナンバーテールズ」「運命線探偵78」「獣爾騎兵」の公式サイト（Vue.js 3 ＋ SASS ＋ GitHub Pages） |
+| [ナンバーテールズ](https://www.numbertales-radiann.com/) ・ [運命線探偵78](https://fateline-investigator78.com/) ・ [獣爾騎兵](https://www.shauer-riders.com/) ・ [アンオースドロジカ](https://www.unauthedlogica-radiann.com/) | 「ナンバーテールズ」「運命線探偵78」「獣爾騎兵」「アンオースドロジカ」の公式サイト（Vue.js 3 ＋ SASS ＋ GitHub Pages） |
 
 <p align="center">
 <a href="https://github.com/radiann-kswg/RadianNs_WebSite"><img src="assets/thumbs/RadianNs_WebSite.webp" width="24%" alt="RadianNs_WebSite の画像" title="RadianNs_WebSite"></a>
 <a href="https://www.numbertales-radiann.com/"><img src="assets/thumbs/site-numbertales.webp" width="24%" alt="ナンバーテールズ公式サイトの画像" title="ナンバーテールズ"></a>
 <a href="https://fateline-investigator78.com/"><img src="assets/thumbs/site-fateline-investigator78.webp" width="24%" alt="運命線探偵78公式サイトの画像" title="運命線探偵78"></a>
 <a href="https://www.shauer-riders.com/"><img src="assets/thumbs/site-shauer-riders.webp" width="24%" alt="獣爾騎兵公式サイトの画像" title="獣爾騎兵"></a>
+<a href="https://www.unauthedlogica-radiann.com/"><img src="assets/thumbs/site-unauthedlogica.webp" width="24%" alt="アンオースドロジカ公式サイトの画像" title="アンオースドロジカ"></a>
 </p>
 
 </details>
@@ -223,13 +224,14 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 
 
 <details>
-<summary>ほか 3 件</summary>
+<summary>ほか 4 件</summary>
 
 | リポジトリ | 内容 |
 | --- | --- |
-| キリル型番の IC 資料 | К155・КМ155・К555・К131 など、キリル文字の型番を持つソ連・東欧のロジック IC を、原綴り・ラテン表記・74 系の対応番号から調べる収集資料。機能は 7400 系列と同様に整理されており、収集台帳と回路構造の資料で確認できる（端子と定格はメーカー資料との照合前。収集台帳：[K155SeriesCollection](https://github.com/radiann-kswg/K155SeriesCollection) ・ 回路構造：[K155SeriesStructure](https://github.com/radiann-kswg/K155SeriesStructure)） |
+| キリル型番の IC 資料 | キリル文字の型番を持つソ連・東欧のロジック IC を、原綴り・ラテン表記・74 系の対応番号から調べる収集資料。機能は 7400 系列と同様に整理されており、収集台帳と回路構造の資料で確認できる（端子と定格はメーカー資料との照合前。К155・КМ155・К555・К131 など 7400 シリーズ互換については、収集台帳：[K155SeriesCollection](https://github.com/radiann-kswg/K155SeriesCollection) ・ 回路構造：[K155SeriesStructure](https://github.com/radiann-kswg/K155SeriesStructure)）。К1802 系の演算用 IC （西部生産の型番について一部が対応未確認）は、収集台帳：[K1802SeriesCollection](https://github.com/radiann-kswg/K1802SeriesCollection) ・ 内部構造：[K1802SeriesStructure](https://github.com/radiann-kswg/K1802SeriesStructure)） |
 | TESLA 製 MH シリーズ IC 資料 | チェコスロバキアの TESLA 製 MH シリーズを、刻印の型番とロジック番号の両方から引く資料集と、出力段の回路・ゲートの端子配置を読む資料。計画品や調査候補も含む（製品サイトでは関連資料として案内。収集台帳：[TeslaMHSeriesCollection](https://github.com/radiann-kswg/TeslaMHSeriesCollection) ・ 内部回路：[TeslaMHSeriesStructure](https://github.com/radiann-kswg/TeslaMHSeriesStructure)） |
-| 論理素子以外の DIP IC 資料 | SRAM やタイマーなど、DIP パッケージの IC を汎用型番から調べる資料集。型番ページで、メーカー・末尾記号・外形をメーカー資料の該当ページと照合でき、機能は 7400 系列と同様に整理されている（製品サイト「ラストラステクニカ・インストゥルメント」では関連資料として案内。収集台帳：[VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) ・ 内部回路： [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure)） |
+| 論理素子以外の DIP IC 資料 | タイマーやインターフェースなど、DIP パッケージの IC を汎用型番から調べる資料集。型番ページで、メーカー・末尾記号・外形をメーカー資料の該当ページと照合でき、機能は 7400 系列と同様に整理されている（製品サイト「ラストラステクニカ・インストゥルメント」では関連資料として案内。収集台帳：[VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) ・ 内部回路： [VariousDIPSeriesStructure](https://github.com/radiann-kswg/VariousDIPSeriesStructure)） |
+| 記憶器・アナログ信号用の DIP IC 資料 | SRAM・EPROM などの記憶器と、A/D・D/A コンバータや計装アンプなどを、それぞれ専用の台帳にまとめた資料。最初の版で、内部構造の資料は見本の頁が中心（記憶器：[収集台帳](https://github.com/radiann-kswg/MemoryDIPSeriesCollection) ・ [内部構造](https://github.com/radiann-kswg/MemoryDIPSeriesStructure)／アナログ：[収集台帳](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesCollection) ・ [内部構造](https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesStructure)） |
 
 <p align="center">
 <a href="https://github.com/radiann-kswg/K155SeriesCollection"><img src="assets/thumbs/K155SeriesCollection.webp" width="24%" alt="K155SeriesCollection の画像" title="K155SeriesCollection"></a>
@@ -238,6 +240,12 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 <a href="https://github.com/radiann-kswg/VariousDIPSeriesStructure"><img src="assets/thumbs/VariousDIPSeriesStructure.webp" width="24%" alt="VariousDIPSeriesStructure の画像" title="VariousDIPSeriesStructure"></a>
 <a href="https://github.com/radiann-kswg/TeslaMHSeriesCollection"><img src="assets/thumbs/TeslaMHSeriesCollection.webp" width="24%" alt="TeslaMHSeriesCollection の画像" title="TeslaMHSeriesCollection"></a>
 <a href="https://github.com/radiann-kswg/TeslaMHSeriesStructure"><img src="assets/thumbs/TeslaMHSeriesStructure.webp" width="24%" alt="TeslaMHSeriesStructure の画像" title="TeslaMHSeriesStructure"></a>
+<a href="https://github.com/radiann-kswg/MemoryDIPSeriesCollection"><img src="assets/thumbs/MemoryDIPSeriesCollection.webp" width="24%" alt="記憶器の型番からたどれる資料" title="MemoryDIPSeriesCollection"></a>
+<a href="https://github.com/radiann-kswg/MemoryDIPSeriesStructure"><img src="assets/thumbs/MemoryDIPSeriesStructure.webp" width="24%" alt="28C64 の制御線と動作" title="MemoryDIPSeriesStructure"></a>
+<a href="https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesCollection"><img src="assets/thumbs/MCPAndAnalogDIPSeriesCollection.webp" width="24%" alt="アナログ信号用 IC の分類と信号の流れ" title="MCPAndAnalogDIPSeriesCollection"></a>
+<a href="https://github.com/radiann-kswg/MCPAndAnalogDIPSeriesStructure"><img src="assets/thumbs/MCPAndAnalogDIPSeriesStructure.webp" width="24%" alt="MCP3208 の端子の役割" title="MCPAndAnalogDIPSeriesStructure"></a>
+<a href="https://github.com/radiann-kswg/K1802SeriesCollection"><img src="assets/thumbs/K1802SeriesCollection.webp" width="24%" alt="К1802 系の型番の読み方" title="K1802SeriesCollection"></a>
+<a href="https://github.com/radiann-kswg/K1802SeriesStructure"><img src="assets/thumbs/K1802SeriesStructure.webp" width="24%" alt="К1802 系の構造資料の読み進め方" title="K1802SeriesStructure"></a>
 </p>
 
 </details>
@@ -290,7 +298,8 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 | リポジトリ | 内容 |
 | --- | --- |
 | [7400SeriesEmulator](https://github.com/radiann-kswg/7400SeriesEmulator) | 7400 系・CMOS 4000 系の論理回路と、自作 CPU（7400sCCP8・X5Y2DP など 4 機種）の動作を確かめるシミュレーター。ブラウザに IC を置いて配線し、信号が伝わる順番や CPU の命令を追う。Digital でも命令列を実行して期待値と照合する（実機での電圧・遅延は未検証） |
-| 自作CPU「7400sCCP8 / 7400sCCP16」 | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」と 16 ビット CPU「7400sCCP16」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成（本体：[7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor)） |
+| 自作CPU「7400sCCP8」 | 集めた 7400 シリーズ IC で組む自作 8 ビット CPU「7400sCCP8」。新しい型番を入手したら、その IC を使う基板だけを差し替えられる構成（本体：[7400SeriesProcessor](https://github.com/radiann-kswg/7400SeriesProcessor)） |
+| 自作CPU「LustrousSignal」 | 16 ビット CPU「7400sCCP16」の計画を 7400 シリーズから切り離し、名前を改めた独自の計算機。同じ式を、連続した電圧で解くアナログ層と、8 桁と既約分数を正確に数えるデジタル層の両方で計算し、答えの差をニキシー管で見せる構想（回路と部品は未定。CC BY-NC 4.0。本体：[LustrousSignalProcessor](https://github.com/radiann-kswg/LustrousSignalProcessor)） |
 | 自作CPU「X5Y2DP」 | 十進の 1 桁を陰陽の 2 択と五行の 5 択で表し、十進の 1 桁を「5 以上か」と「5 で割った余り」に分け、同じ回路で十進加算と桁ごとの論理演算を行う自作十進 CPU「X5Y2DP」の設計案（本体：[7400SeriesDecimalistProcessor](https://github.com/radiann-kswg/7400SeriesDecimalistProcessor) ・ 十進回路構造：[BiQuinaryDecimalistStructure](https://github.com/radiann-kswg/BiQuinaryDecimalistStructure)） |
 | 自作ハードウェアブループリント型計算機「NumHwCP8x2」 | ブロックの位置と向きが計算式になる、ハードウェアブループリント型の計算機の設計。現在は論理モデルの段階で、実機は未検証（本体：[NumberHardwareCalculateProcessor](https://github.com/radiann-kswg/NumberHardwareCalculateProcessor) ・ 演算ブロック回路構造：[NumberHardwareCalculateStructure](https://github.com/radiann-kswg/NumberHardwareCalculateStructure) ・ GFX/LVGL 表示器：[NumberDisplay8x2_for-GFX-and-LVGL](https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL)） |
 
@@ -302,9 +311,10 @@ PenchantManufacture の 3 件（ImageAssets・ImageAssets-CJK・ImagePipeline）
 </p>
 
 <p align="center">
-<a href="https://github.com/radiann-kswg/NumberHardwareCalculateProcessor"><img src="assets/thumbs/NumberHardwareCalculateProcessor.webp" width="32%" alt="NumberHardwareCalculateProcessor の画像" title="NumberHardwareCalculateProcessor"></a>
-<a href="https://github.com/radiann-kswg/NumberHardwareCalculateStructure"><img src="assets/thumbs/NumberHardwareCalculateStructure.webp" width="32%" alt="NumberHardwareCalculateStructure の画像" title="NumberHardwareCalculateStructure"></a>
-<a href="https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL"><img src="assets/thumbs/NumberDisplay8x2_for-GFX-and-LVGL.webp" width="32%" alt="NumberDisplay8x2_for-GFX-and-LVGL の画像" title="NumberDisplay8x2_for-GFX-and-LVGL"></a>
+<a href="https://github.com/radiann-kswg/LustrousSignalProcessor"><img src="assets/thumbs/LustrousSignalProcessor.webp" width="24%" alt="LustrousSignal の全体図" title="LustrousSignalProcessor"></a>
+<a href="https://github.com/radiann-kswg/NumberHardwareCalculateProcessor"><img src="assets/thumbs/NumberHardwareCalculateProcessor.webp" width="24%" alt="NumberHardwareCalculateProcessor の画像" title="NumberHardwareCalculateProcessor"></a>
+<a href="https://github.com/radiann-kswg/NumberHardwareCalculateStructure"><img src="assets/thumbs/NumberHardwareCalculateStructure.webp" width="24%" alt="NumberHardwareCalculateStructure の画像" title="NumberHardwareCalculateStructure"></a>
+<a href="https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL"><img src="assets/thumbs/NumberDisplay8x2_for-GFX-and-LVGL.webp" width="24%" alt="NumberDisplay8x2_for-GFX-and-LVGL の画像" title="NumberDisplay8x2_for-GFX-and-LVGL"></a>
 </p>
 
 ---
